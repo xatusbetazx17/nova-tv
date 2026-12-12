@@ -1,0 +1,963 @@
+{
+ "version": "1.1.0",
+ "countries": [
+  {
+   "code": "DO",
+   "name_es": "República Dominicana",
+   "name_en": "Dominican Republic",
+   "channels": [
+    {
+     "name": "CDN 37",
+     "url": "https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8",
+     "logo": "https://i.imgur.com/eQyjIgf.png"
+    },
+    {
+     "name": "Color Visión 9",
+     "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+     "logo": "https://i.imgur.com/rkgWToA.jpg"
+    },
+    {
+     "name": "Telemicro 5",
+     "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
+     "logo": "https://i.imgur.com/WhgySAk.png"
+    },
+    {
+     "name": "Telesistema 11",
+     "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+     "logo": "https://i.imgur.com/ZzeZKCu.png"
+    },
+    {
+     "name": "Canal 4 RD (CERTV)",
+     "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
+     "logo": "https://i.imgur.com/3AqCAji.png"
+    },
+    {
+     "name": "RTVD Canal 17",
+     "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
+     "logo": "https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png"
+    },
+    {
+     "name": "Supercanal 33",
+     "url": "https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8",
+     "logo": "https://i.imgur.com/AZBamNi.png"
+    },
+    {
+     "name": "Cinevisión Canal 19",
+     "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
+     "logo": "https://i.imgur.com/mJN2XNm.png"
+    },
+    {
+     "name": "Latina TV Internacional",
+     "url": "https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8",
+     "logo": "https://i.imgur.com/UAfyeYT.png"
+    },
+    {
+     "name": "Televida",
+     "url": "https://cnn.hostlagarto.com/televida/playlist.m3u8",
+     "logo": "https://i.imgur.com/S8Zdn41.png"
+    },
+    {
+     "name": "Telecanal 28",
+     "url": "https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8",
+     "logo": "https://i.imgur.com/hEJ6lZ9.png"
+    },
+    {
+     "name": "Telenews Canal 40",
+     "url": "https://stream1.28tv.online/TeleNewsCanal40/index.m3u8",
+     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg"
+    }
+   ]
+  },
+  {
+   "code": "PR",
+   "name_es": "Puerto Rico",
+   "name_en": "Puerto Rico",
+   "channels": [
+    {
+     "name": "TeleOnce 11",
+     "url": "https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8",
+     "logo": "https://i.imgur.com/Crt3P4N.png"
+    },
+    {
+     "name": "WKAQ-TV 2.2 (Punto 2)",
+     "url": "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8",
+     "logo": "https://i.imgur.com/TL6xy4y.png"
+    },
+    {
+     "name": "Boricua TV",
+     "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8",
+     "logo": "https://www.boricuatv.net/uploads/8/3/9/1/83918842/published/1468328426.png?1496069545"
+    },
+    {
+     "name": "WXWZ-LD 23.1",
+     "url": "https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8",
+     "logo": "https://i.imgur.com/rjmGc9p.png"
+    },
+    {
+     "name": "La-X",
+     "url": "https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8",
+     "logo": "https://i.imgur.com/i2GnQTq.png"
+    },
+    {
+     "name": "Radio Isla TV",
+     "url": "https://panel2.videocontentstreaming.com/live/4fd37e086394ac7e11a87acbc55e8f91.m3u8",
+     "logo": "https://i.ibb.co/PDThYr5/Logo-Radio-Isla.png"
+    }
+   ]
+  },
+  {
+   "code": "CU",
+   "name_es": "Cuba",
+   "name_en": "Cuba",
+   "channels": [
+    {
+     "name": "Radio y Televisión Martí",
+     "url": "https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8",
+     "logo": "https://i.imgur.com/J2ZMa4g.png"
+    }
+   ]
+  },
+  {
+   "code": "MX",
+   "name_es": "México",
+   "name_en": "Mexico",
+   "channels": [
+    {
+     "name": "Canal Once",
+     "url": "https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png"
+    },
+    {
+     "name": "Canal 22",
+     "url": "https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8",
+     "logo": "https://i.imgur.com/6qiYvhe.png"
+    },
+    {
+     "name": "Justicia TV",
+     "url": "https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8",
+     "logo": "https://i.imgur.com/zyAS1hk.png"
+    },
+    {
+     "name": "Canal del Congreso",
+     "url": "https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8",
+     "logo": "https://i.imgur.com/xAC6gQO.png"
+    },
+    {
+     "name": "Imagen TV",
+     "url": "https://igd-it-runtime.otteravision.com/igd/it/it.m3u8",
+     "logo": "https://i.imgur.com/lKrRvtS.png"
+    },
+    {
+     "name": "Azteca Uno +1",
+     "url": "https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8",
+     "logo": "https://i.imgur.com/rRxgBtI.png"
+    },
+    {
+     "name": "Mexiquense TV",
+     "url": "https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8",
+     "logo": "https://i.imgur.com/iVfzakA.png"
+    },
+    {
+     "name": "Jalisco TV",
+     "url": "https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8",
+     "logo": "https://i.imgur.com/N4meE8I.png"
+    }
+   ]
+  },
+  {
+   "code": "GT",
+   "name_es": "Guatemala",
+   "name_en": "Guatemala",
+   "channels": [
+    {
+     "name": "TV Maya",
+     "url": "https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8",
+     "logo": "https://i.imgur.com/BGFa4OO.png"
+    },
+    {
+     "name": "Canal 13 Chiquimula",
+     "url": "https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8",
+     "logo": "https://scontent.fgua13-1.fna.fbcdn.net/v/t39.30808-6/841533063_2004411224260271_3379917015417336204_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=hMG-8Vr_VJcQ7kNvwGTXw7g&_nc_oc=Adr_H8nFtoVtkkocFCfnj8k3-dcY1haZjkf_31ptYbwkvoXA6QQRo6-P-DKaKT-ZKqHBxKVcVpa0QhBTTl_2bSur&_nc_zt=23&_nc_ht=scontent.fgua13-1.fna&_nc_gid=WsfZOEA4uGDavxF5-Ldntw&_nc_ss=7b3a8&oh=00_AQQ8xEJjbZfwX9Rekt6bH-vgHf2l8OhcgEfeIPQhO4O2dw&oe=6B0D1507"
+    },
+    {
+     "name": "Canal 100 Chinique",
+     "url": "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8",
+     "logo": "https://i.imgur.com/ygNKJXx.png"
+    },
+    {
+     "name": "SIL TV",
+     "url": "https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8",
+     "logo": "https://i.imgur.com/tWZXRVu.png"
+    },
+    {
+     "name": "World TV Guatemala",
+     "url": "https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8",
+     "logo": "https://i.ibb.co/G4cTmRgz/World-Tv-Guatemala.png"
+    },
+    {
+     "name": "Maxivisión TV",
+     "url": "https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8",
+     "logo": "https://i.imgur.com/UC8WrEN.jpg"
+    }
+   ]
+  },
+  {
+   "code": "HN",
+   "name_es": "Honduras",
+   "name_en": "Honduras",
+   "channels": [
+    {
+     "name": "Azteca Honduras",
+     "url": "https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8",
+     "logo": "https://i.imgur.com/sxFh1dw.png"
+    },
+    {
+     "name": "Canal 11 Honduras",
+     "url": "https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8",
+     "logo": "https://i.imgur.com/Sht2Rd4.png"
+    },
+    {
+     "name": "Globo TV Honduras",
+     "url": "https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8",
+     "logo": "https://i.imgur.com/hxGvZ77.png"
+    },
+    {
+     "name": "Suyapa TV",
+     "url": "https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8",
+     "logo": "https://i.imgur.com/I7GuToz.png"
+    },
+    {
+     "name": "Campus TV",
+     "url": "https://5e85d90130e77.streamlock.net/6052/6052/playlist.m3u8",
+     "logo": "https://i.imgur.com/E1TmADM.png"
+    },
+    {
+     "name": "CHTV",
+     "url": "https://viewhn.com/chtv/live/playlist.m3u8",
+     "logo": "https://i.imgur.com/QLQgwc6.png"
+    }
+   ]
+  },
+  {
+   "code": "SV",
+   "name_es": "El Salvador",
+   "name_en": "El Salvador",
+   "channels": [
+    {
+     "name": "Megavisión Canal 21",
+     "url": "https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8",
+     "logo": "https://i.imgur.com/HbdYU9k.png"
+    },
+    {
+     "name": "Canal 11 TuTV",
+     "url": "https://stream.giostreaming.app/canal11/canal11.m3u8",
+     "logo": "https://i.imgur.com/itqQEux.png"
+    },
+    {
+     "name": "Ágape TV",
+     "url": "https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8",
+     "logo": "https://i.imgur.com/DsGmrnc.png"
+    },
+    {
+     "name": "TL+",
+     "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8",
+     "logo": "https://tlmas.elektamedia.com/assets/imgs/logo.png"
+    },
+    {
+     "name": "RTV Canal 57",
+     "url": "https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8",
+     "logo": "https://i.imgur.com/tnOGWqL.png"
+    },
+    {
+     "name": "Sol TV",
+     "url": "https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8",
+     "logo": "https://i.imgur.com/jaBxxpt.png"
+    }
+   ]
+  },
+  {
+   "code": "NI",
+   "name_es": "Nicaragua",
+   "name_en": "Nicaragua",
+   "channels": [
+    {
+     "name": "TN8",
+     "url": "https://streamingcws30.com/tn8/videotn8/playlist.m3u8",
+     "logo": "https://i.imgur.com/m0Zdxiz.png"
+    },
+    {
+     "name": "Canal 10 Nicaragua",
+     "url": "https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8",
+     "logo": "https://i.imgur.com/ztp781b.png"
+    },
+    {
+     "name": "Escúchame Radio TV",
+     "url": "https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8",
+     "logo": "https://i.imgur.com/gt6UvG8.png"
+    }
+   ]
+  },
+  {
+   "code": "CR",
+   "name_es": "Costa Rica",
+   "name_en": "Costa Rica",
+   "channels": [
+    {
+     "name": "Canal 8 (Multimedios)",
+     "url": "https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+     "logo": "https://i.imgur.com/nefPi2Y.png"
+    },
+    {
+     "name": "¡OPA! Canal 38",
+     "url": "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8",
+     "logo": "https://i.imgur.com/300c1ZH.png"
+    },
+    {
+     "name": "Colosal TV",
+     "url": "https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8",
+     "logo": "https://i.imgur.com/0DZB3eB.png"
+    },
+    {
+     "name": "TicaVisión",
+     "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
+     "logo": "https://i.imgur.com/mev90pC.jpg"
+    },
+    {
+     "name": "TV Sur Canal 9",
+     "url": "http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8",
+     "logo": "https://i.imgur.com/7HbISMV.png"
+    },
+    {
+     "name": "Tele Uno",
+     "url": "http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8",
+     "logo": "https://i.imgur.com/eRwYxc2.png"
+    }
+   ]
+  },
+  {
+   "code": "PA",
+   "name_es": "Panamá",
+   "name_en": "Panama",
+   "channels": [
+    {
+     "name": "Nex TV Canal 21",
+     "url": "https://movil.ejeserver.com/live/nextv.m3u8",
+     "logo": "https://i.imgur.com/QQBd052.png"
+    },
+    {
+     "name": "Más 23 TV (SERTV)",
+     "url": "https://movil.ejeserver.com/live/mas23tv.m3u8",
+     "logo": "https://i.imgur.com/y0h8dlX.png"
+    },
+    {
+     "name": "Hosanna Visión",
+     "url": "https://1206618505.rsc.cdn77.org/LS-ATL-59020-1/playlist.m3u8",
+     "logo": "https://i.imgur.com/v0tc51l.png"
+    },
+    {
+     "name": "Visión Latina",
+     "url": "https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/64917431-2f51-0a46-d4d0-04d111b2393f/master.m3u8",
+     "logo": "https://i.imgur.com/TG30lWA.jpg"
+    },
+    {
+     "name": "Planet 100.9 FM TV",
+     "url": "https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8",
+     "logo": "https://i.imgur.com/8ZIBs8l.png"
+    },
+    {
+     "name": "Pindín TV",
+     "url": "https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7.m3u8",
+     "logo": "https://i.imgur.com/UaQC0l8.jpeg"
+    }
+   ]
+  },
+  {
+   "code": "CO",
+   "name_es": "Colombia",
+   "name_en": "Colombia",
+   "channels": [
+    {
+     "name": "Radiónica TV (RTVC)",
+     "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
+     "logo": "https://i.imgur.com/fMThEZ2.png"
+    },
+    {
+     "name": "Red+ Noticias",
+     "url": "https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8",
+     "logo": "https://i.imgur.com/kuqkTMC.png"
+    },
+    {
+     "name": "Blu Radio TV",
+     "url": "https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8",
+     "logo": "https://i.imgur.com/w2t8CGT.png"
+    },
+    {
+     "name": "RCN Novelas",
+     "url": "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8",
+     "logo": "https://i.imgur.com/9wxdWNQ.png"
+    }
+   ]
+  },
+  {
+   "code": "VE",
+   "name_es": "Venezuela",
+   "name_en": "Venezuela",
+   "channels": [
+    {
+     "name": "teleSUR",
+     "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
+     "logo": "https://i.imgur.com/P50VjRX.png"
+    },
+    {
+     "name": "Globovisión",
+     "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
+     "logo": "https://i.imgur.com/v6nRdxQ.png"
+    },
+    {
+     "name": "Vale TV",
+     "url": "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8",
+     "logo": "https://i.imgur.com/NMI2Wed.png"
+    },
+    {
+     "name": "Venevisión Internacional",
+     "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8",
+     "logo": "https://i.imgur.com/vtGED07.jpg"
+    }
+   ]
+  },
+  {
+   "code": "EC",
+   "name_es": "Ecuador",
+   "name_en": "Ecuador",
+   "channels": [
+    {
+     "name": "Ecuador TV",
+     "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
+     "logo": "https://i.imgur.com/hj6EYwe.png"
+    },
+    {
+     "name": "Ecuavisa",
+     "url": "https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8",
+     "logo": "https://i.imgur.com/Hl5wowk.png"
+    },
+    {
+     "name": "Oromar TV",
+     "url": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
+     "logo": "https://oromartv.com/images/OTV400.png"
+    },
+    {
+     "name": "TV Legislativa",
+     "url": "https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8",
+     "logo": "https://i.imgur.com/3Y6Lp5l.png"
+    }
+   ]
+  },
+  {
+   "code": "PE",
+   "name_es": "Perú",
+   "name_en": "Peru",
+   "channels": [
+    {
+     "name": "Latina Noticias 24/7",
+     "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
+     "logo": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png"
+    },
+    {
+     "name": "América Internacional",
+     "url": "https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470",
+     "logo": "https://i.imgur.com/4ZTKAGd.png"
+    },
+    {
+     "name": "TV Cosmos",
+     "url": "https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8",
+     "logo": "https://i.imgur.com/nr4ctt4.png"
+    },
+    {
+     "name": "RTP",
+     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8",
+     "logo": "https://i.imgur.com/nHMqAHn.jpeg"
+    },
+    {
+     "name": "SolTV",
+     "url": "https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8",
+     "logo": "https://i.imgur.com/GtNkuAc.png"
+    },
+    {
+     "name": "Piura TV",
+     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8",
+     "logo": "https://i.imgur.com/KnJAqbd.png"
+    }
+   ]
+  },
+  {
+   "code": "BO",
+   "name_es": "Bolivia",
+   "name_en": "Bolivia",
+   "channels": [
+    {
+     "name": "Unitel Tarija",
+     "url": "https://edge.enhdtv.com/global/index.m3u8",
+     "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png"
+    },
+    {
+     "name": "UMSA TVU",
+     "url": "https://edge.enhdtv.com/8190/index.m3u8",
+     "logo": "https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412"
+    },
+    {
+     "name": "El Deber TV",
+     "url": "https://master.tucableip.com/eldebertv/index.m3u8",
+     "logo": "https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg"
+    },
+    {
+     "name": "Red América TV",
+     "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
+     "logo": "https://i.imgur.com/qYNmeDe.png"
+    }
+   ]
+  },
+  {
+   "code": "PY",
+   "name_es": "Paraguay",
+   "name_en": "Paraguay",
+   "channels": [
+    {
+     "name": "Paraguay TV",
+     "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
+     "logo": "https://i.imgur.com/TWnTZ3c.png"
+    },
+    {
+     "name": "E40 TV",
+     "url": "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
+     "logo": "https://i.imgur.com/0RypDUY.png"
+    },
+    {
+     "name": "RCC TV",
+     "url": "https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion",
+     "logo": "https://i.imgur.com/sd9iOIh.png"
+    },
+    {
+     "name": "América Paraguay",
+     "url": "https://america-live.argosworkspace.com/america/index.m3u8",
+     "logo": "https://i.imgur.com/0COKxet.png"
+    },
+    {
+     "name": "Canal Guapa",
+     "url": "https://guapa-live.argosworkspace.com/guapa/index.m3u8",
+     "logo": "https://canalguapa.tv/guapa-isologo.png"
+    },
+    {
+     "name": "Unión TV",
+     "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+     "logo": "https://i.imgur.com/No9YzNC.png"
+    }
+   ]
+  },
+  {
+   "code": "UY",
+   "name_es": "Uruguay",
+   "name_en": "Uruguay",
+   "channels": [
+    {
+     "name": "Canal 11 Punta del Este",
+     "url": "https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8",
+     "logo": "https://i.imgur.com/TYiMGUD.png"
+    },
+    {
+     "name": "Canal Más",
+     "url": "https://canalmasuruguay.com/hls/720p/index.m3u8",
+     "logo": "https://i.imgur.com/gs1L1mW.png"
+    },
+    {
+     "name": "TV Universal",
+     "url": "https://stream.universal.org.uy/hls/0/stream.m3u8",
+     "logo": "https://i.imgur.com/KD4aZ7W.jpeg"
+    },
+    {
+     "name": "Misión Vida TV",
+     "url": "https://5bf8041cb3fed.streamlock.net/zoefm/zoefm/playlist.m3u8",
+     "logo": "https://i.imgur.com/8JgBuTm.png"
+    }
+   ]
+  },
+  {
+   "code": "AR",
+   "name_es": "Argentina",
+   "name_en": "Argentina",
+   "channels": [
+    {
+     "name": "América TV",
+     "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png"
+    },
+    {
+     "name": "El Trece",
+     "url": "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
+     "logo": "https://i.imgur.com/TrgBAdA.png"
+    },
+    {
+     "name": "Canal 26",
+     "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png"
+    },
+    {
+     "name": "TV Pública Fueguina",
+     "url": "https://nd106.republicaservers.com/hls/c8094/index.m3u8",
+     "logo": "https://i.imgur.com/4dUvFqa.png"
+    },
+    {
+     "name": "Ciudad TV Resistencia",
+     "url": "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8",
+     "logo": "https://i.imgur.com/oL8SMTL.png"
+    },
+    {
+     "name": "Canal Universidad MDP",
+     "url": "https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8",
+     "logo": "https://i.imgur.com/trmPKYw.png"
+    },
+    {
+     "name": "Santa Fe Canal",
+     "url": "https://canalsantaferts.argtelemax.workers.dev",
+     "logo": "https://i.imgur.com/C1mY5X4.png"
+    }
+   ]
+  },
+  {
+   "code": "CL",
+   "name_es": "Chile",
+   "name_en": "Chile",
+   "channels": [
+    {
+     "name": "TVN3",
+     "url": "https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8",
+     "logo": "https://i.imgur.com/9LEiQPJ.png"
+    },
+    {
+     "name": "T13 En Vivo",
+     "url": "https://redirector.dps.live/hls/t13/playlist.m3u8",
+     "logo": "https://i.imgur.com/2Vlkl2x.png"
+    },
+    {
+     "name": "TV Senado",
+     "url": "https://janus-tv-ply.senado.cl/playlist/playlist.m3u8",
+     "logo": "https://i.imgur.com/CNUZ6ig.png"
+    },
+    {
+     "name": "ADN TV",
+     "url": "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8",
+     "logo": "https://i.imgur.com/AVfTwNw.png"
+    },
+    {
+     "name": "BioBio TV",
+     "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
+     "logo": "https://i.imgur.com/lhglEUP.png"
+    },
+    {
+     "name": "TV+",
+     "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png"
+    },
+    {
+     "name": "13C",
+     "url": "https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8",
+     "logo": "https://i.imgur.com/Zfe2f5j.png"
+    }
+   ]
+  },
+  {
+   "code": "ES",
+   "name_es": "España",
+   "name_en": "Spain",
+   "channels": [
+    {
+     "name": "RTVE La 1",
+     "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
+     "logo": "https://i.ibb.co/MxJNPHsn/La-1.png"
+    },
+    {
+     "name": "RTVE La 2",
+     "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
+     "logo": "https://i.ibb.co/rfsr9PSh/La-2.png"
+    },
+    {
+     "name": "Clan",
+     "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
+     "logo": "https://i.ibb.co/vv3FC2Nv/clan.png"
+    },
+    {
+     "name": "3CatInfo (TV3)",
+     "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png"
+    },
+    {
+     "name": "Telemadrid INT",
+     "url": "https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/TeleMadrid_INT_Logo.jpg/960px-TeleMadrid_INT_Logo.jpg"
+    },
+    {
+     "name": "Canal Sur Andalucía",
+     "url": "https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8",
+     "logo": "https://i.imgur.com/lznnA4v.png"
+    },
+    {
+     "name": "ETB2 On",
+     "url": "https://cdn1.etbon.eus/etb2on/index.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg"
+    },
+    {
+     "name": "Galicia TV Europa",
+     "url": "https://crtvg-europa.flumotion.cloud/playlist.m3u8",
+     "logo": "https://i.imgur.com/dvkzH8n.png"
+    },
+    {
+     "name": "Canal Extremadura",
+     "url": "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png"
+    },
+    {
+     "name": "Televisión Canaria",
+     "url": "https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8",
+     "logo": "https://rtvc.es/archivos/2020/03/logo-mobilretina.png"
+    },
+    {
+     "name": "À Punt",
+     "url": "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960px-Logotip_d%27%C3%80_Punt_%282017-%29.svg.png"
+    }
+   ]
+  },
+  {
+   "code": "INT",
+   "name_es": "Internacional",
+   "name_en": "International",
+   "channels": [
+    {
+     "name": "NHK World-Japan",
+     "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8",
+     "logo": "https://i.imgur.com/TDCuUDs.png"
+    },
+    {
+     "name": "CGTN Español",
+     "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+     "logo": "https://i.imgur.com/Poz3xfi.png"
+    },
+    {
+     "name": "CGTN English",
+     "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png"
+    },
+    {
+     "name": "i24NEWS English",
+     "url": "https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8",
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png"
+    },
+    {
+     "name": "CNA",
+     "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+     "logo": "https://i.imgur.com/awIDugE.png"
+    },
+    {
+     "name": "TV5Monde",
+     "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8",
+     "logo": "https://i.imgur.com/WmRbudc.png"
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+     "logo": "https://i.imgur.com/BrW7gk8.png"
+    }
+   ]
+  }
+ ],
+ "movies": [
+  {
+   "title": "Night of the Living Dead",
+   "year": 1968,
+   "language": "en",
+   "url": "https://archive.org/download/night_of_the_living_dead_dvd/Night.mp4",
+   "poster": "https://archive.org/services/img/night_of_the_living_dead_dvd"
+  },
+  {
+   "title": "Nosferatu",
+   "year": 1922,
+   "language": "en",
+   "url": "https://archive.org/download/Nosferatu1922/Nosferatu.mp4",
+   "poster": "https://archive.org/services/img/Nosferatu1922"
+  },
+  {
+   "title": "Metropolis",
+   "year": 1927,
+   "language": "en",
+   "url": "https://archive.org/download/Metropolis1927EnglishVersion/Metropolis_1927_English_Version.mp4",
+   "poster": "https://archive.org/services/img/Metropolis1927EnglishVersion"
+  },
+  {
+   "title": "Sherlock Jr.",
+   "year": 1924,
+   "language": "en",
+   "url": "https://archive.org/download/sherlockjr1924_201909/Sherlock%20Jr.%20-%20Buster%20Keaton%20%281924%29%20HD%20%5B720p%5D.mp4",
+   "poster": "https://archive.org/services/img/sherlockjr1924_201909"
+  },
+  {
+   "title": "The General",
+   "year": 1926,
+   "language": "en",
+   "url": "https://archive.org/download/The_General_Buster_Keaton/The_General.mp4",
+   "poster": "https://archive.org/services/img/The_General_Buster_Keaton"
+  },
+  {
+   "title": "Charade",
+   "year": 1963,
+   "language": "en",
+   "url": "https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4",
+   "poster": "https://archive.org/services/img/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie"
+  },
+  {
+   "title": "His Girl Friday",
+   "year": 1940,
+   "language": "en",
+   "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+   "poster": "https://archive.org/services/img/his_girl_friday"
+  },
+  {
+   "title": "Plan 9 from Outer Space",
+   "year": 1959,
+   "language": "en",
+   "url": "https://archive.org/download/plan-9-from-outer-space_202009/Plan%209%20from%20Outer%20Space.mp4",
+   "poster": "https://archive.org/services/img/plan-9-from-outer-space_202009"
+  },
+  {
+   "title": "The Little Shop of Horrors",
+   "year": 1960,
+   "language": "en",
+   "url": "https://archive.org/download/TheLittleShopOfHorrors1960/The-Little-Shop-of-Horrors.mp4",
+   "poster": "https://archive.org/services/img/TheLittleShopOfHorrors1960"
+  },
+  {
+   "title": "Reefer Madness",
+   "year": 1936,
+   "language": "en",
+   "url": "https://archive.org/download/reefer_madness1938/reefer_madness1938.mp4",
+   "poster": "https://archive.org/services/img/reefer_madness1938"
+  },
+  {
+   "title": "Duck and Cover",
+   "year": 1951,
+   "language": "en",
+   "url": "https://archive.org/download/DuckandC1951/DuckandC1951.mp4",
+   "poster": "https://archive.org/services/img/DuckandC1951"
+  },
+  {
+   "title": "The Phantom of the Opera",
+   "year": 1925,
+   "language": "en",
+   "url": "https://archive.org/download/ThePhantomOfTheOpera1925NewYorkGeneralReleasePrint_620/ThePhantomOfTheOpera1925PublicDomainScore_512kb.mp4",
+   "poster": "https://archive.org/services/img/ThePhantomOfTheOpera1925NewYorkGeneralReleasePrint_620"
+  },
+  {
+   "title": "The Lost World",
+   "year": 1925,
+   "language": "en",
+   "url": "https://archive.org/download/TheLostWorld512/TheLostWorld512.mp4",
+   "poster": "https://archive.org/services/img/TheLostWorld512"
+  },
+  {
+   "title": "Steamboat Bill, Jr.",
+   "year": 1928,
+   "language": "en",
+   "url": "https://archive.org/download/STEAMBOATBILLJR.1928BusterKeaton/STEAMBOAT%20BILL%2C%20JR.%20%281928%29%20--%20Buster%20Keaton.mp4",
+   "poster": "https://archive.org/services/img/STEAMBOATBILLJR.1928BusterKeaton"
+  },
+  {
+   "title": "The Kid",
+   "year": 1921,
+   "language": "en",
+   "url": "https://archive.org/download/the-kid-1921_202208/The%20Kid%201921.mp4",
+   "poster": "https://archive.org/services/img/the-kid-1921_202208"
+  },
+  {
+   "title": "A Trip to the Moon",
+   "year": 1902,
+   "language": "en",
+   "url": "https://archive.org/download/ATripToTheMoon20Fps/TripToTheMoon20Fps.mp4",
+   "poster": "https://archive.org/services/img/ATripToTheMoon20Fps"
+  },
+  {
+   "title": "The Cabinet of Dr. Caligari",
+   "year": 1920,
+   "language": "en",
+   "url": "https://archive.org/download/thecabinetofdrcaligari/KabinettDesDoktorCaligariDas_512kb.mp4",
+   "poster": "https://archive.org/services/img/thecabinetofdrcaligari"
+  },
+  {
+   "title": "House on Haunted Hill",
+   "year": 1959,
+   "language": "en",
+   "url": "https://archive.org/download/HouseOnHauntedHill1959/House-On-Haunted-Hill.mp4",
+   "poster": "https://archive.org/services/img/HouseOnHauntedHill1959"
+  },
+  {
+   "title": "Carnival of Souls",
+   "year": 1962,
+   "language": "en",
+   "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
+   "poster": "https://archive.org/services/img/CarnivalofSouls"
+  },
+  {
+   "title": "Detour",
+   "year": 1945,
+   "language": "en",
+   "url": "https://archive.org/download/Detour1945_201808/Detour%20%281945%29.mp4",
+   "poster": "https://archive.org/services/img/Detour1945_201808"
+  },
+  {
+   "title": "D.O.A.",
+   "year": 1950,
+   "language": "en",
+   "url": "https://archive.org/download/DOA1950/DOA%20%281950%29.mp4",
+   "poster": "https://archive.org/services/img/DOA1950"
+  },
+  {
+   "title": "Scarlet Street",
+   "year": 1945,
+   "language": "en",
+   "url": "https://archive.org/download/ScarletStreet/Scarlet_Street.mp4",
+   "poster": "https://archive.org/services/img/ScarletStreet"
+  },
+  {
+   "title": "Beat the Devil",
+   "year": 1953,
+   "language": "en",
+   "url": "https://archive.org/download/BeatTheDevil1953/BeatTheDevil1954.mp4",
+   "poster": "https://archive.org/services/img/BeatTheDevil1953"
+  },
+  {
+   "title": "McLintock!",
+   "year": 1963,
+   "language": "en",
+   "url": "https://archive.org/download/Mclintock.avi/Mclintock.mp4",
+   "poster": "https://archive.org/services/img/Mclintock.avi"
+  },
+  {
+   "title": "Nosferatu (subtítulos en español)",
+   "year": 1922,
+   "language": "es",
+   "url": "https://archive.org/download/nosferatu-1922-sub-espanol/Nosferatu%20%281922%29%20%5BSub-Espa%C3%B1ol%5D.mp4",
+   "poster": "https://archive.org/services/img/nosferatu-1922-sub-espanol"
+  },
+  {
+   "title": "El fantasma de la ópera (subtítulos en español)",
+   "year": 1925,
+   "language": "es",
+   "url": "https://archive.org/download/el-fantasma-de-la-opera-1925-sub-espanol/El%20Fantasma%20de%20la%20%C3%93pera%20-%201925%20%28sub%20Espa%C3%B1ol%29.mp4",
+   "poster": "https://archive.org/services/img/el-fantasma-de-la-opera-1925-sub-espanol"
+  },
+  {
+   "title": "El gabinete del Dr. Caligari (subtítulos en español)",
+   "year": 1920,
+   "language": "es",
+   "url": "https://archive.org/download/NightOfTheLivingDeadwithSpanishSubtitles/TheCabinetOfDrCaligari_SpanishSubs_512kb.mp4",
+   "poster": "https://archive.org/services/img/NightOfTheLivingDeadwithSpanishSubtitles"
+  }
+ ]
+}
