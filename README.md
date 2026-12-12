@@ -1,14 +1,14 @@
 # Nova TV
 
 Free, legal live TV channels, movies and anime in your browser - 26 languages.
-Works on Android, iPhone, Linux, computer and TV. Installable as a PWA.
+Works on Android, iPhone, Linux, computer and TV. Installable as a PWA - tap "Install app" (also on the login screen) to choose the web app, the Android APK or the Linux AppImage.
 
 Watch: https://xatusbetazx17.github.io/nova-tv/
 
-## Downloads (v1.1.1)
+## Downloads (v1.1.2)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.1/Nova-TV-1.1.1.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.1/Nova-TV-1.1.1-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.2/Nova-TV-1.1.2.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.2/Nova-TV-1.1.2-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
