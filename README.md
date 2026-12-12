@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.5)
+## Downloads (v1.1.6)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.5/Nova-TV-1.1.5.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.5/Nova-TV-1.1.5-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.6/Nova-TV-1.1.6.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.6/Nova-TV-1.1.6-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -43,3 +43,8 @@ Movies, Prime Video Freevee, The Roku Channel, Fandango at Home and
 Internet Archive; availability varies by country), and you can now
 add your own websites to "My list" (name + address, synced to your
 account).
+
+New in v1.1.6: pricing and PayPal payment on the end-of-trial
+screen ($4.99/month, $12.99/3 months, $39.99/year; the channels
+are free - you pay for the app and support), plus a small price
+line on the login screen.
