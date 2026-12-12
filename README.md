@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.3)
+## Downloads (v1.1.4)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.3/Nova-TV-1.1.3.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.3/Nova-TV-1.1.3-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.4/Nova-TV-1.1.4.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.4/Nova-TV-1.1.4-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -30,3 +30,9 @@ automatically from channels.json in this repo.
 update from its URL, check which channels still work and delete the
 unavailable ones; free channels always stay). Content you add yourself
 is your responsibility.
+
+New in v1.1.4: a sleep timer (15-120 minutes, with countdown and a
+good-night screen), a verse of the day card (Reina-Valera 1909 /
+King James), and a weather card for your region (approximate
+location by connection, or exact location only if you tap the
+button; °C/°F). The verse/weather cards can be hidden.
