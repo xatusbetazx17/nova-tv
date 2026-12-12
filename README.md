@@ -47,4 +47,5 @@ account).
 New in v1.1.6: pricing and PayPal payment on the end-of-trial
 screen ($4.99/month, $12.99/3 months, $39.99/year; the channels
 are free - you pay for the app and support), plus a small price
-line on the login screen.
+line on the login screen. Nova TV is family-safe:
+no adult section, only free legal channels and official services.
