@@ -5,10 +5,10 @@ Works on Android, iPhone, Linux, computer and TV. Installable as a PWA.
 
 Watch: https://xatusbetazx17.github.io/nova-tv/
 
-## Downloads (v1.1.0)
+## Downloads (v1.1.1)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.0/Nova-TV-1.1.0.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.0/Nova-TV-1.1.0-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.1/Nova-TV-1.1.1.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.1/Nova-TV-1.1.1-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -17,7 +17,11 @@ Includes free legal channels by country (Dominican Republic first, plus
 Puerto Rico, Mexico, Spain, Colombia, Argentina and more), international
 channels (DW, RTVE 24h, ABC News, Al Jazeera, TRT World, Bloomberg,
 Red Bull TV, NASA TV, Arirang), free public-domain movies, an Anime
-category, search and favorites. The country/movie lists update
+category, an "Apps" section with shortcuts that open the official
+apps/websites of third-party services (YouTube, Netflix, Prime Video,
+Disney+, Max, Hulu, Pluto TV, Tubi, Spotify, Twitch, Crunchyroll;
+you sign in with your own account - Nova TV is not affiliated with
+them), search and favorites. The country/movie lists update
 automatically from channels.json in this repo.
 
 "My list" accepts your own M3U playlists (download/import .m3u files,
