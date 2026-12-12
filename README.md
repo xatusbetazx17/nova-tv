@@ -5,10 +5,10 @@ Works on Android, iPhone, Linux, computer and TV. Installable as a PWA - tap "In
 
 Watch: https://xatusbetazx17.github.io/nova-tv/
 
-## Downloads (v1.1.2)
+## Downloads (v1.1.3)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.2/Nova-TV-1.1.2.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.2/Nova-TV-1.1.2-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.3/Nova-TV-1.1.3.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.3/Nova-TV-1.1.3-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
