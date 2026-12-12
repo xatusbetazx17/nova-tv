@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.4)
+## Downloads (v1.1.5)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.4/Nova-TV-1.1.4.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.4/Nova-TV-1.1.4-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.5/Nova-TV-1.1.5.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.5/Nova-TV-1.1.5-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -36,3 +36,10 @@ good-night screen), a verse of the day card (Reina-Valera 1909 /
 King James), and a weather card for your region (approximate
 location by connection, or exact location only if you tap the
 button; °C/°F). The verse/weather cards can be hidden.
+
+New in v1.1.5: a "Películas gratis" section with shortcuts to legal
+free movie services (ViX, Canela TV, Tubi, Pluto TV, Plex, YouTube
+Movies, Prime Video Freevee, The Roku Channel, Fandango at Home and
+Internet Archive; availability varies by country), and you can now
+add your own websites to "My list" (name + address, synced to your
+account).
