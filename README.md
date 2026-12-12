@@ -5,6 +5,8 @@ Works on Android, iPhone, Linux, computer and TV. Installable as a PWA - tap "In
 
 Watch: https://xatusbetazx17.github.io/nova-tv/
 
+📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
+
 ## Downloads (v1.1.3)
 
 - Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.3/Nova-TV-1.1.3.apk
