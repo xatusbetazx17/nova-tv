@@ -1123,5 +1123,457 @@
    "url": "https://rpn3.bozztv.com/jbstv-srt/srt-push/jbstv/playlist.m3u8",
    "logo": "https://yt3.googleusercontent.com/ytc/AIdro_lDWY-W9dD7UvLlp1NuWLJs1wV6t_KjeOT-1iVVIGuLZ8U=s512-c-k-c0x00ffffff-no-rj"
   }
+ ],
+ "kids": [
+  {
+   "name": "Clan",
+   "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
+   "logo": "https://i.ibb.co/vv3FC2Nv/clan.png",
+   "language": "es"
+  },
+  {
+   "name": "13 Kids",
+   "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
+   "logo": "https://i.imgur.com/8WJUbSD.png",
+   "language": "es"
+  },
+  {
+   "name": "TVG Infantil",
+   "url": "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8",
+   "logo": "https://i.imgur.com/brsE5Ow.png",
+   "language": "gl"
+  },
+  {
+   "name": "TVG Pequerrechos",
+   "url": "https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8",
+   "logo": "https://i.imgur.com/rS9i9RL.png",
+   "language": "gl"
+  },
+  {
+   "name": "Dios Te Ve Kids",
+   "url": "https://s.emisoras.tv:8081/diostevekids/index.m3u8",
+   "logo": "https://i.imgur.com/GnZicVH.png",
+   "language": "es"
+  },
+  {
+   "name": "PBS Kids",
+   "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
+   "logo": "https://i.imgur.com/fg8c9WK.png",
+   "language": "en"
+  },
+  {
+   "name": "BabyFirst",
+   "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+   "logo": "https://i.imgur.com/WxLHBwu.png",
+   "language": "en"
+  },
+  {
+   "name": "Baby Shark TV",
+   "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
+   "logo": "https://i.imgur.com/SbBKr8L.png",
+   "language": "en"
+  },
+  {
+   "name": "Kartoon Channel",
+   "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
+   "logo": "https://i.imgur.com/1luzP3T.png",
+   "language": "en"
+  },
+  {
+   "name": "3ABN Kids",
+   "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
+   "logo": "https://i.imgur.com/z3npqO1.png",
+   "language": "en"
+  },
+  {
+   "name": "TVOKids",
+   "url": "https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png",
+   "language": "en"
+  }
+ ],
+ "sports": [
+  {
+   "name": "Teledeporte",
+   "url": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+   "logo": "https://i.ibb.co/0jxLdjnY/TDP.png",
+   "language": "es"
+  },
+  {
+   "name": "FIFA+ Español (Hispanoamérica)",
+   "url": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+   "language": "es"
+  },
+  {
+   "name": "beIN SPORTS XTRA en Español",
+   "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
+   "logo": "https://i.imgur.com/V562tpO.png",
+   "language": "es"
+  },
+  {
+   "name": "TyC Sports",
+   "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",
+   "language": "es"
+  },
+  {
+   "name": "Colimdo TV",
+   "url": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8",
+   "logo": "https://i.imgur.com/ZeUgLCa.png",
+   "language": "es"
+  },
+  {
+   "name": "ITV Deportes",
+   "url": "https://thm-it-roku.otteravision.com/thm/it/it.m3u8",
+   "logo": "https://iili.io/J1kV1Bn.png",
+   "language": "es"
+  },
+  {
+   "name": "Esport3",
+   "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",
+   "language": "ca"
+  },
+  {
+   "name": "beIN SPORTS XTRA",
+   "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+   "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+   "language": "en"
+  },
+  {
+   "name": "CBS Sports Golazo Network",
+   "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
+   "logo": "https://i.imgur.com/eMjutHS.png",
+   "language": "en"
+  },
+  {
+   "name": "NBC Sports NOW",
+   "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008",
+   "logo": "https://i.imgur.com/EzNf2Yx.png",
+   "language": "en"
+  },
+  {
+   "name": "Stadium",
+   "url": "https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8",
+   "logo": "https://i.imgur.com/SnZOiER.png",
+   "language": "en"
+  }
+ ],
+ "music": [
+  {
+   "name": "Vevo Latino",
+   "url": "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8",
+   "logo": "https://i.imgur.com/D7SwmuB.png",
+   "language": "es"
+  },
+  {
+   "name": "Stingray Romance Latino",
+   "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+   "language": "es"
+  },
+  {
+   "name": "Stingray Today's Latin Pop",
+   "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8",
+   "logo": "https://i.imgur.com/Os3kRRP.png",
+   "language": "es"
+  },
+  {
+   "name": "Salsa Latina FM",
+   "url": "https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8",
+   "logo": "https://i.imgur.com/uDJPCju.png",
+   "language": "es"
+  },
+  {
+   "name": "Urbano TV",
+   "url": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
+   "logo": "https://i.imgur.com/KVVU9PI.png",
+   "language": "es"
+  },
+  {
+   "name": "Sol Musica",
+   "url": "https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8",
+   "logo": "https://i.imgur.com/rbJrmPw.png",
+   "language": "es"
+  },
+  {
+   "name": "Radionica",
+   "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
+   "logo": "https://i.imgur.com/fMThEZ2.png",
+   "language": "es"
+  },
+  {
+   "name": "Activa TV",
+   "url": "https://streamtv.mediasector.es/hls/activatv/index.m3u8",
+   "logo": "https://i.imgur.com/VCUZKiw.png",
+   "language": "es"
+  },
+  {
+   "name": "TVOMIX",
+   "url": "https://cloud.tvomix.com/TVOMIX/index.m3u8",
+   "logo": "https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png",
+   "language": "es"
+  },
+  {
+   "name": "Trace Urban",
+   "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
+   "logo": "https://i.imgur.com/DLIbUMx.png",
+   "language": "en"
+  },
+  {
+   "name": "Qwest TV",
+   "url": "https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8",
+   "logo": "https://i.imgur.com/DjgNNHK.png",
+   "language": "en"
+  },
+  {
+   "name": "Deluxe Music",
+   "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8",
+   "logo": "https://i.imgur.com/HimuPPb.png",
+   "language": "de"
+  },
+  {
+   "name": "Vevo Pop",
+   "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
+   "logo": "https://i.imgur.com/dZHktKR.png",
+   "language": "en"
+  },
+  {
+   "name": "Vevo Hip Hop",
+   "url": "https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8",
+   "logo": "https://i.imgur.com/Lbc9cYw.png",
+   "language": "en"
+  },
+  {
+   "name": "Vevo 2K",
+   "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8",
+   "logo": "https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/featuredImage.jpg",
+   "language": "en"
+  },
+  {
+   "name": "Vevo '90s",
+   "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8",
+   "logo": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
+   "language": "en"
+  },
+  {
+   "name": "Vevo '80s",
+   "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8",
+   "logo": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
+   "language": "en"
+  },
+  {
+   "name": "Now 80s",
+   "url": "https://lightningnow80-samsungau.amagi.tv/playlist.m3u8",
+   "logo": "https://i.imgur.com/YyPnMeB.png",
+   "language": "en"
+  },
+  {
+   "name": "Now 90s00s",
+   "url": "https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8",
+   "logo": "https://images.pluto.tv/channels/660c209e19ca71000846cf38/colorLogoPNG.png",
+   "language": "en"
+  },
+  {
+   "name": "Stingray Hit List",
+   "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8",
+   "logo": "https://i.imgur.com/lgpIwId.png",
+   "language": "en"
+  },
+  {
+   "name": "Stingray Today's K-Pop",
+   "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8",
+   "logo": "https://i.imgur.com/mMbntB5.png",
+   "language": "ko"
+  },
+  {
+   "name": "Stingray Karaoke",
+   "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8",
+   "logo": "https://i.imgur.com/9TLTLS3.png",
+   "language": "en"
+  },
+  {
+   "name": "California Music Channel",
+   "url": "https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8",
+   "logo": "https://i.imgur.com/FyNot5W.png",
+   "language": "en"
+  },
+  {
+   "name": "30A Music",
+   "url": "https://30a-tv.com/music.m3u8",
+   "logo": "https://i.imgur.com/gNWg9tl.png",
+   "language": "en"
+  }
+ ],
+ "radio": [
+  {
+   "name": "Z101 101.3 FM",
+   "url": "https://streaming.z101digital.com/z101",
+   "logo": "https://z101digital.com/favicon.ico",
+   "language": "es",
+   "genre": "Noticias y opinión"
+  },
+  {
+   "name": "CDN Radio 92.5 FM",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CDNRADIO_925.mp3",
+   "logo": "https://i.imgur.com/NWVW9QV.png",
+   "language": "es",
+   "genre": "Noticias y deportes"
+  },
+  {
+   "name": "Ritmo 96.5 FM",
+   "url": "https://stream.zenolive.com/y0br5ck4ququv",
+   "logo": "https://ritmo96.com/wp-content/uploads/2024/04/ritmo96.png",
+   "language": "es",
+   "genre": "Pop / Top 40"
+  },
+  {
+   "name": "Mortal 104.9 FM",
+   "url": "https://radio.telemicro.com.do/mortal104",
+   "logo": "",
+   "language": "es",
+   "genre": "Urbano"
+  },
+  {
+   "name": "La Bakana 105.9 FM (Santiago)",
+   "url": "https://stream.zeno.fm/f3nffca3jsfuv",
+   "logo": "https://labakana1059fm.com/favicon.ico",
+   "language": "es",
+   "genre": "Urbano / Tropical"
+  },
+  {
+   "name": "Zol 106.5 FM",
+   "url": "https://stream.zeno.fm/w6x7q7dtpy5tv",
+   "logo": "https://cdn.onlineradiobox.com/img/fblogo/1/32371.v9.png",
+   "language": "es",
+   "genre": "Noticias y opinión"
+  },
+  {
+   "name": "Alofoke FM 99.3",
+   "url": "https://radiordomi.com:8566/stream",
+   "logo": "https://cdn.onlineradiobox.com/img/fblogo/7/126797.v4.png",
+   "language": "es",
+   "genre": "Urbano / Talk"
+  },
+  {
+   "name": "LOS40 República Dominicana",
+   "url": "https://stream.zeno.fm/sse58hcighnvv",
+   "logo": "",
+   "language": "es",
+   "genre": "Pop / Top 40"
+  },
+  {
+   "name": "Dominicana FM 98.9",
+   "url": "https://protvradiostream.com:8610/;",
+   "logo": "https://dominicanafmrd.com/wp-content/uploads/2022/08/cropped-DFM-32x32.png",
+   "language": "es",
+   "genre": "Tropical / Noticias"
+  },
+  {
+   "name": "La 91.1 FM",
+   "url": "https://stream.zeno.fm/859cd7buqg8uv",
+   "logo": "https://la91fm.com/favicon.ico",
+   "language": "es",
+   "genre": "Pop / Rock"
+  },
+  {
+   "name": "Super K 100.7 FM",
+   "url": "https://grupomedrano.stream-audio.com:8856/SuperK",
+   "logo": "",
+   "language": "es",
+   "genre": "Tropical / Variada"
+  },
+  {
+   "name": "Disco 106.1 FM",
+   "url": "https://radiordomi.com/8118/stream",
+   "logo": "",
+   "language": "es",
+   "genre": "Salsa / Disco"
+  },
+  {
+   "name": "Radio Amanecer 98.1 FM",
+   "url": "https://sp.sintonizapp.com:7003/;type=mp3",
+   "logo": "https://radioamanecer.org.do/img/logoGrande.png",
+   "language": "es",
+   "genre": "Cristiana"
+  },
+  {
+   "name": "Pura Vida 92.9 FM",
+   "url": "https://cast10.plugstreaming.com/stream/pvsdq",
+   "logo": "https://cdn.onlineradiobox.com/img/fblogo/4/32474.v6.png",
+   "language": "es",
+   "genre": "Cristiana contemporánea"
+  },
+  {
+   "name": "Radio Eternidad",
+   "url": "https://cast5.my-control-panel.com/proxy/radioete/stream?type=.mp3",
+   "logo": "",
+   "language": "es",
+   "genre": "Cristiana"
+  },
+  {
+   "name": "Radio Visión Cristiana Internacional",
+   "url": "https://livestreamcdn.net:2000/stream/RadioVisionCristianaRadio/",
+   "logo": "",
+   "language": "es",
+   "genre": "Cristiana"
+  },
+  {
+   "name": "K-LOVE",
+   "url": "https://maestro.emfcdn.com/stream_for/k-love/airable/aac",
+   "logo": "https://www.klove.com/favicon.ico",
+   "language": "en",
+   "genre": "Cristiana contemporánea"
+  },
+  {
+   "name": "Air1",
+   "url": "https://maestro.emfcdn.com/stream_for/air1/airable/aac",
+   "logo": "https://www.air1.com/favicon.ico",
+   "language": "en",
+   "genre": "Adoración cristiana"
+  },
+  {
+   "name": "Radio Nueva Vida",
+   "url": "https://maestro.emfcdn.com/stream_for/radio-nueva-vida/airable/aac",
+   "logo": "",
+   "language": "es",
+   "genre": "Cristiana"
+  },
+  {
+   "name": "Redentor 104.1 FM",
+   "url": "https://livestreamcdn.net:2000/stream/Redentor104.1FM/stream",
+   "logo": "",
+   "language": "es",
+   "genre": "Cristiana"
+  },
+  {
+   "name": "La Mega 106.9 FM (Puerto Rico)",
+   "url": "https://liveaudio.lamusica.com/PR_WMEG/playlist.m3u8",
+   "logo": "",
+   "language": "es",
+   "genre": "Urbano / Top 40"
+  },
+  {
+   "name": "La Mega 97.9 FM (Nueva York)",
+   "url": "https://liveaudio.lamusica.com/NY_WSKQ_icy",
+   "logo": "",
+   "language": "es",
+   "genre": "Urbano / Tropical"
+  },
+  {
+   "name": "Cadena SER",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3",
+   "logo": "",
+   "language": "es",
+   "genre": "Noticias y opinión"
+  },
+  {
+   "name": "LOS40 España",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3",
+   "logo": "https://los40.com/favicon.ico",
+   "language": "es",
+   "genre": "Pop / Top 40"
+  }
  ]
 }
