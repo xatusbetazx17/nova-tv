@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.11)
+## Downloads (v1.1.12)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.11/Nova-TV-1.1.11.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.11/Nova-TV-1.1.11-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.12/Nova-TV-1.1.12.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.12/Nova-TV-1.1.12-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -67,8 +67,12 @@ OpenAI, Claude, DeepSeek, Groq, Mistral or OpenRouter) for natural
 requests by voice or text. The key stays on the client's device.
 Without a key, basic voice/text commands are free.
 
-New in v1.1.11: fixed the Retro emulator start screen (the loading overlay
-covered the Start button). Retro, cloud gaming and gamepad as in v1.1.10:
+New in v1.1.12: Retro controller fixes - a controller connected before
+the app opens (e.g. via a dock on Steam Deck) is now detected and
+assigned to player 1, the Retro panel shows the detected controller,
+and while a game is running app navigation/scroll are fully suspended
+(only Select+Start exits). Bottom game menu: save/load, cheats,
+settings, fullscreen. Retro, cloud gaming and gamepad as in v1.1.10:
 a "🕹️ Retro" section
 with a bring-your-own-game emulator (EmulatorJS; Nova TV provides no
 games - use only games you legally own; your file stays on your device),
