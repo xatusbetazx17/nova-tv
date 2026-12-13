@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.15)
+## Downloads (v1.2.0)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.15/Nova-TV-1.1.15.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.15/Nova-TV-1.1.15-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.2.0/Nova-TV-1.2.0.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.2.0/Nova-TV-1.2.0-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -108,3 +108,5 @@ pay on their official page with your own account), and full gamepad
 support (D-pad/stick navigate, A = OK, B = Back, X = favorite,
 Y = guide, L/R = channel prev/next, Start = play/pause; in Retro games
 the controller belongs to the game, hold Select+Start 2s to exit).
+
+New in v1.2.0: QR share code (downloadable PNG), admin announcement banner, expiry reminder with renew button, 3-device limit per account (self-service removal, admin reset), 4 themes (dark/light/night blue/green), optional parental PIN to leave the kids profile, real now/next program guide for channels with public listings (epg.json, updated daily by GitHub Actions; title/times only), and an affiliate-links framework for Apps/services (empty by default, admin-configured, disclosed in-app). All in 26 languages.

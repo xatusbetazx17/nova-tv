@@ -6,11 +6,13 @@
 //                        myList, myListSource, myListUpdatedAt,
 //                        profiles, profilesUpdatedAt,
 //                        referralCode, referredBy, referralCount,
-//                        referralBonusGranted }
+//                        referralBonusGranted, devices }
 //        users/{uid}/retroSaves/{id} = { core, game, stateB64, size,
 //                        updatedAt }  (Retro save states, owner-only,
 //                        small consoles only, <=700KB state, the app
 //                        caps at 10 saves/account; ROMs never upload)
+//        config/announcement {text,active,updatedAt}, config/affiliates {links,updatedAt}
+//          (signed-in read, admin write only)
 //        paymentClaims/{id} = { uid, email, plan, amount, days,
 //                        txnId, status, referredBy, createdAt,
 //                        doneAt }  ("Ya pagué" notices; admin activates)
@@ -67,7 +69,9 @@ service cloud.firestore {
         && (!('referralCount' in data)
               || data.referralCount is number)
         && (!('referralBonusGranted' in data)
-              || data.referralBonusGranted is bool);
+              || data.referralBonusGranted is bool)
+        && (!('devices' in data)
+              || (data.devices is list && data.devices.size() <= 10));
     }
 
     match /users/{uid} {
@@ -98,7 +102,7 @@ service cloud.firestore {
             && request.resource.data.diff(resource.data)
                  .affectedKeys()
                  .hasOnly(['myList', 'myListSource', 'myListUpdatedAt',
-              'profiles', 'profilesUpdatedAt', 'pinHash'])
+              'profiles', 'profilesUpdatedAt', 'pinHash', 'devices'])
             && validListFields(request.resource.data));
 
       allow delete: if isAdmin();
@@ -120,6 +124,11 @@ service cloud.firestore {
           && request.resource.data.size <= 716800
           && request.resource.data.updatedAt is number;
       }
+    }
+
+    match /config/{docId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
     }
 
     match /paymentClaims/{claimId} {
