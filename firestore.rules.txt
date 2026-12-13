@@ -1,0 +1,131 @@
+// Nova TV Firestore security rules
+// Project: nova-tv-a7af8  (publish in Firebase console > Firestore > Rules)
+//
+// Model: users/{uid} = { email, active, createdAt,
+//                        paidUntil, trialEndsAt, pinHash,
+//                        myList, myListSource, myListUpdatedAt,
+//                        profiles, profilesUpdatedAt,
+//                        referralCode, referredBy, referralCount,
+//                        referralBonusGranted }
+//        paymentClaims/{id} = { uid, email, plan, amount, days,
+//                        txnId, status, referredBy, createdAt,
+//                        doneAt }  ("Ya pagué" notices; admin activates)
+// - A client creates only their own doc, born inactive (active:false),
+//   with their own email. Nobody can activate themselves.
+// - Trial: 3 free days counted in the app from createdAt (the client
+//   never writes trialEndsAt). After that, access needs paidUntil in
+//   the future, set MANUALLY by the admin (no automatic payment yet).
+// - The owner may update ONLY myList* / profiles* / pinHash on their
+//   own doc; they can NEVER write active, paidUntil or trialEndsAt.
+// - Only the admin (xatusbetazx17@gmail.com) can read all users,
+//   change activation/payment/trial, or delete users. The admin
+//   account itself always has full access in the app.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isAdmin() {
+      return signedIn()
+        && request.auth.token.email == 'xatusbetazx17@gmail.com';
+    }
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function validListFields(data) {
+      return (!('myList' in data)
+              || (data.myList is list && data.myList.size() <= 2000))
+        && (!('myListSource' in data)
+              || (data.myListSource is string
+                  && data.myListSource.size() <= 2048))
+        && (!('myListUpdatedAt' in data)
+              || data.myListUpdatedAt is number)
+        && (!('profiles' in data)
+              || (data.profiles is list && data.profiles.size() <= 5))
+        && (!('profilesUpdatedAt' in data)
+              || data.profilesUpdatedAt is number)
+        && (!('pinHash' in data)
+              || (data.pinHash is string && data.pinHash.size() <= 128))
+        && (!('paidUntil' in data)
+              || data.paidUntil is number
+              || data.paidUntil is timestamp)
+        && (!('trialEndsAt' in data)
+              || data.trialEndsAt is number
+              || data.trialEndsAt is timestamp)
+        && (!('referralCode' in data)
+              || (data.referralCode is string
+                  && data.referralCode.size() <= 16))
+        && (!('referredBy' in data)
+              || (data.referredBy is string
+                  && data.referredBy.size() <= 16))
+        && (!('referralCount' in data)
+              || data.referralCount is number)
+        && (!('referralBonusGranted' in data)
+              || data.referralBonusGranted is bool);
+    }
+
+    match /users/{uid} {
+      // Owner reads own doc (access watch + sync); admin reads all.
+      allow read: if isOwner(uid) || isAdmin();
+
+      // Create own doc only, own email, born inactive. The allowlist
+      // excludes paidUntil/trialEndsAt/pinHash, so a client can never
+      // create themselves paid, on an extended trial, or active.
+      // (The admin account itself may be created active.)
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(
+             ['email', 'active', 'createdAt',
+              'myList', 'myListSource', 'myListUpdatedAt',
+              'profiles', 'profilesUpdatedAt',
+              'referralCode', 'referredBy'])
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.createdAt is timestamp
+        && (request.resource.data.active == false || isAdmin())
+        && validListFields(request.resource.data);
+
+      // Admin: full update (activation, paidUntil, trialEndsAt).
+      // Owner: ONLY list/profile/PIN fields — email, active,
+      // createdAt, paidUntil and trialEndsAt can never be changed
+      // by the owner.
+      allow update: if (isAdmin() && validListFields(request.resource.data))
+        || (isOwner(uid)
+            && request.resource.data.diff(resource.data)
+                 .affectedKeys()
+                 .hasOnly(['myList', 'myListSource', 'myListUpdatedAt',
+              'profiles', 'profilesUpdatedAt', 'pinHash'])
+            && validListFields(request.resource.data));
+
+      allow delete: if isAdmin();
+    }
+
+    match /paymentClaims/{claimId} {
+      // Client creates ONLY their own pending claim; only admin reads
+      // all / marks done. A claim never activates anything by itself.
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(
+             ['uid', 'email', 'plan', 'amount', 'days', 'txnId',
+              'status', 'referredBy', 'createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.plan in ['month', 'quarter', 'year']
+        && request.resource.data.amount is number
+        && request.resource.data.days in [30, 90, 365]
+        && request.resource.data.txnId is string
+        && request.resource.data.txnId.size() <= 64
+        && request.resource.data.status == 'pending'
+        && request.resource.data.referredBy is string
+        && request.resource.data.referredBy.size() <= 16
+        && request.resource.data.createdAt is timestamp;
+      allow read: if isAdmin()
+        || (signedIn() && resource.data.uid == request.auth.uid);
+      allow update, delete: if isAdmin();
+    }
+
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
