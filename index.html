@@ -1132,13 +1132,13 @@
         <span class="io-note" data-i18n="installWebNote">Sin descargar archivos: queda con su logo en tu pantalla de inicio.</span></span>
       </button>
       <a class="install-opt" id="downloadApkLink" target="_blank" rel="noopener"
-         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.10/Nova-TV-1.1.10.apk">
+         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.11/Nova-TV-1.1.11.apk">
         <span class="io-icon" aria-hidden="true">📱</span>
         <span><span class="io-title"><span data-i18n="downloadApk">Descargar para Android (APK)</span> · ~1 MB</span>
         <span class="io-note" data-i18n="apkNote">Tócalo para instalar y permite instalar desde esta fuente si Android lo pide.</span></span>
       </a>
       <a class="install-opt" id="downloadLinuxLink" target="_blank" rel="noopener"
-         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.10/Nova-TV-1.1.10-x86_64.AppImage">
+         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.11/Nova-TV-1.1.11-x86_64.AppImage">
         <span class="io-icon" aria-hidden="true">🐧</span>
         <span><span class="io-title"><span data-i18n="downloadLinux">Descargar para Linux (AppImage)</span> · ~104 MB</span>
         <span class="io-note" data-i18n="linuxNote">Dale permiso de ejecución (chmod +x) y ábrelo. Para PC Intel/AMD.</span></span>
@@ -3146,39 +3146,44 @@ $("ytModal").addEventListener("click", function(e){ if (e.target === $("ytModal"
 
 /* ---------- Retro emulator (bring your own game) ----------
    Legal BYO-game only: Nova TV provides no games and no ROM links.
-   The user's file runs locally via EmulatorJS (CDN) inside an iframe;
-   nothing is uploaded. Closing removes the iframe, stopping the game.
-   Fix Dec 12 (black screen on iPhone/GBA): pass the real File object
-   (with its name/extension, e.g. game.gba) to EmulatorJS instead of a
-   blob: URL with no filename, which cores could not identify; and do
-   NOT autostart (EJS_startOnLoaded) because a fresh iframe on iOS has
-   had no user interaction, so audio/video froze on a black screen.
-   The EmulatorJS start button now shows; tapping it boots the game. */
+   The user's file runs locally via EmulatorJS (CDN), loaded directly
+   in the main page (documented integration); nothing is uploaded.
+   Closing exits the emulator and removes its container.
+   Fixes Dec 12: pass the real File object (name/extension, e.g.
+   game.gba) instead of an extensionless blob: URL; do NOT autostart
+   (EJS_startOnLoaded) so the start tap provides the user interaction
+   iOS requires; and remove the loading overlay from the DOM on
+   ready — the old overlay's inline display:flex overrode its hidden
+   attribute and covered the start button forever ("Cargando el
+   emulador…" with no button, in browser and Linux app alike). */
 var RETRO_CORES = {nes:"nes",fds:"nes",unif:"nes",unf:"nes",
   smc:"snes",sfc:"snes",fig:"snes",swc:"snes",
   md:"segaMD",gen:"segaMD",smd:"segaMD",sms:"segaMS",gg:"segaGG",
   gb:"gb",gbc:"gb",gba:"gba",z64:"n64",n64:"n64",v64:"n64",
   bin:"psx",cue:"psx",iso:"psx",chd:"psx",pbp:"psx"};
-var retroUrl = "", retroTimer = null, retroBooted = false;
-window.__novaRetroFile = null;
 function retroCoreFor(file){
   var sel = $("retroCore");
   if (sel && sel.value) return sel.value;
   var ext = (file.name.split(".").pop() || "").toLowerCase();
   return RETRO_CORES[ext] || "";
 }
+var retroTimer = null, retroBooted = false, retroScript = null;
 function retroShowError(){
   var err = $("retroError");
   if (err){ err.textContent = t("retroLoadError"); err.hidden = false; }
-  var ov = $("retroLoading"); if (ov) ov.hidden = true;
+  var ov = $("retroLoading"); if (ov) ov.remove();
 }
 function closeRetro(){
+  if (retroTimer){ clearTimeout(retroTimer); retroTimer = null; }
+  try{
+    if (window.EJS_emulator && window.EJS_emulator.started && window.EJS_emulator.callEvent)
+      window.EJS_emulator.callEvent("exit");
+  }catch(e){}
+  try{ delete window.EJS_emulator; }catch(e){ window.EJS_emulator = null; }
+  if (retroScript){ retroScript.remove(); retroScript = null; }
   var stage = $("retroStage");
   if (stage){ stage.innerHTML = ""; stage.hidden = true; }
-  if (retroTimer){ clearTimeout(retroTimer); retroTimer = null; }
   retroBooted = false;
-  window.__novaRetroFile = null;
-  if (retroUrl){ try{ URL.revokeObjectURL(retroUrl); }catch(e){} retroUrl = ""; }
   var btn = $("retroCloseBtn"); if (btn) btn.hidden = true;
   var input = $("retroFile"); if (input) input.value = "";
 }
@@ -3191,59 +3196,49 @@ function openRetro(file){
   }
   if (err) err.hidden = true;
   closeRetro();
-  window.__novaRetroFile = file;
-  retroUrl = URL.createObjectURL(file);
   var stage = $("retroStage");
   stage.style.position = "relative";
-  var frame = document.createElement("iframe");
-  frame.title = t("retroCat");
-  frame.setAttribute("allow", "autoplay; gamepad; fullscreen");
-  frame.setAttribute("allowfullscreen", "");
-  frame.style.cssText = "width:100%;height:100%;border:0;display:block;background:#000";
-  frame.srcdoc = "<!DOCTYPE html><html><head><meta charset='utf-8'>"
-    + "<meta name='viewport' content='width=device-width,initial-scale=1'>"
-    + "<style>html,body{margin:0;height:100%;background:#000}#game{width:100%;height:100%}</style></head><body>"
-    + "<div id='game'></div><script>"
-    + "function novaRetroMsg(m){try{window.parent.postMessage({novaRetro:m},'*');}catch(e){}}"
-    + "window.addEventListener('error',function(){novaRetroMsg('error');});"
-    + "window.EJS_player='#game';"
-    + "window.EJS_core=" + JSON.stringify(core) + ";"
-    + "try{window.EJS_gameUrl=window.parent.__novaRetroFile;}catch(e){}"
-    + "if(!window.EJS_gameUrl){window.EJS_gameUrl=" + JSON.stringify(retroUrl) + ";}"
-    + "window.EJS_gameName=" + JSON.stringify(file.name) + ";"
-    + "window.EJS_pathtodata='https://cdn.emulatorjs.org/stable/data/';"
-    + "window.EJS_startOnLoaded=false;"
-    + "window.EJS_volume=0.8;"
-    + "window.EJS_ready=function(){novaRetroMsg('ready');};"
-    + "window.EJS_onGameStart=function(){novaRetroMsg('start');};"
-    + "<\/script><script src='https://cdn.emulatorjs.org/stable/data/loader.js' onerror=\"novaRetroMsg('error')\"><\/script>"
-    + "</body></html>";
+  var game = document.createElement("div");
+  game.id = "novaRetroGame";
+  game.style.cssText = "width:100%;height:100%;min-height:320px";
+  stage.appendChild(game);
   var overlay = document.createElement("div");
   overlay.id = "retroLoading";
   overlay.textContent = "🕹️ " + t("retroLoading");
-  overlay.style.cssText = "position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;background:#000;font-weight:700;text-align:center;padding:16px;z-index:2";
-  stage.appendChild(frame);
+  overlay.style.cssText = "position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;background:#000;font-weight:700;text-align:center;padding:16px;z-index:5;pointer-events:none";
   stage.appendChild(overlay);
   stage.hidden = false;
   $("retroCloseBtn").hidden = false;
   showToast(t("padRetroExit"));
-  retroTimer = setTimeout(function(){ if (!retroBooted) retroShowError(); }, 60000);
-  try{ frame.focus(); }catch(e){}
-}
-window.addEventListener("message", function(e){
-  var stage = $("retroStage");
-  if (!stage || stage.hidden || !e.data || !e.data.novaRetro) return;
-  var frame = stage.querySelector("iframe");
-  if (!frame || e.source !== frame.contentWindow) return;
-  if (e.data.novaRetro === "ready" || e.data.novaRetro === "start"){
+  /* Documented EmulatorJS integration, directly in the main page.
+     The previous srcdoc-iframe version left the loading overlay
+     covering the start button forever (its inline display:flex
+     overrode the hidden attribute), so no button was ever visible.
+     The overlay is now removed from the DOM on ready, and it never
+     blocks taps (pointer-events:none) even while visible. */
+  window.EJS_player = "#novaRetroGame";
+  window.EJS_core = core;
+  window.EJS_gameUrl = file;
+  window.EJS_gameName = file.name;
+  window.EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
+  window.EJS_startOnLoaded = false;
+  window.EJS_volume = 0.8;
+  window.EJS_ready = function(){
     retroBooted = true;
     if (retroTimer){ clearTimeout(retroTimer); retroTimer = null; }
-    var ov = $("retroLoading"); if (ov) ov.hidden = true;
-    var err = $("retroError"); if (err) err.hidden = true;
-  } else if (e.data.novaRetro === "error" && !retroBooted){
-    retroShowError();
-  }
-});
+    var ov = $("retroLoading"); if (ov) ov.remove();
+    var e2 = $("retroError"); if (e2) e2.hidden = true;
+  };
+  window.EJS_onGameStart = function(){
+    retroBooted = true;
+    var ov = $("retroLoading"); if (ov) ov.remove();
+  };
+  retroScript = document.createElement("script");
+  retroScript.src = "https://cdn.emulatorjs.org/stable/data/loader.js";
+  retroScript.onerror = function(){ if (!retroBooted) retroShowError(); };
+  document.body.appendChild(retroScript);
+  retroTimer = setTimeout(function(){ if (!retroBooted) retroShowError(); }, 60000);
+}
 (function(){
   var pick = $("retroPickBtn"), input = $("retroFile"), close = $("retroCloseBtn");
   if (pick && input) pick.addEventListener("click", function(){ input.click(); });
