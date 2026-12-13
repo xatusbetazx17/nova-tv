@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.13)
+## Downloads (v1.1.14)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.13/Nova-TV-1.1.13.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.13/Nova-TV-1.1.13-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.14/Nova-TV-1.1.14.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.14/Nova-TV-1.1.14-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -66,6 +66,13 @@ optional AI assistant that uses the client's own API key (Gemini,
 OpenAI, Claude, DeepSeek, Groq, Mistral or OpenRouter) for natural
 requests by voice or text. The key stays on the client's device.
 Without a key, basic voice/text commands are free.
+
+New in v1.1.14: Retro fullscreen no longer shrinks/exits when
+pressing Start or Select (Steam Deck web browser): fullscreen sizing
+is forced to the full screen, the hold-to-exit hint renders inside
+the fullscreen element, and if fullscreen drops while Select/Start
+is held (tap or hold under 2s) the game re-enters fullscreen. A
+plain Esc exit is respected; holding Select+Start 2s still exits.
 
 New in v1.1.13: exiting a Retro game with the controller now
 requires HOLDING Select+Start for 2 seconds (with an on-screen

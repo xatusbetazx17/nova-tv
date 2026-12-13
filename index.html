@@ -631,6 +631,22 @@
   body.tv .sleep-countdown{font-size:1.15rem;padding:10px 18px}
   html[data-hatch-target="tv"] .home-cards{display:none}
 
+
+  /* Retro fullscreen must fill the screen: inline height:100% on
+     #novaRetroGame resolves against the 4/3 stage box in some
+     browsers (Steam Deck web browser), so pressing Start/Select
+     (resize/focus change) shrank the game back to stage size. */
+  #novaRetroGame:fullscreen, #novaRetroGame:-webkit-full-screen,
+  #retroStage:fullscreen, #retroStage:-webkit-full-screen{
+    width:100vw !important; height:100vh !important;
+    max-width:none !important; max-height:none !important;
+    aspect-ratio:auto !important; margin:0 !important; border-radius:0 !important;
+    background:#000;
+  }
+  #novaRetroGame:fullscreen .ejs_game, #novaRetroGame:fullscreen .ejs_canvas_parent,
+  #novaRetroGame:fullscreen .ejs_canvas{
+    width:100% !important; height:100% !important;
+  }
 </style>
 </head>
 <body class="locked">
@@ -1134,13 +1150,13 @@
         <span class="io-note" data-i18n="installWebNote">Sin descargar archivos: queda con su logo en tu pantalla de inicio.</span></span>
       </button>
       <a class="install-opt" id="downloadApkLink" target="_blank" rel="noopener"
-         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.13/Nova-TV-1.1.13.apk">
+         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.14/Nova-TV-1.1.14.apk">
         <span class="io-icon" aria-hidden="true">📱</span>
         <span><span class="io-title"><span data-i18n="downloadApk">Descargar para Android (APK)</span> · ~1 MB</span>
         <span class="io-note" data-i18n="apkNote">Tócalo para instalar y permite instalar desde esta fuente si Android lo pide.</span></span>
       </a>
       <a class="install-opt" id="downloadLinuxLink" target="_blank" rel="noopener"
-         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.13/Nova-TV-1.1.13-x86_64.AppImage">
+         href="https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.14/Nova-TV-1.1.14-x86_64.AppImage">
         <span class="io-icon" aria-hidden="true">🐧</span>
         <span><span class="io-title"><span data-i18n="downloadLinux">Descargar para Linux (AppImage)</span> · ~104 MB</span>
         <span class="io-note" data-i18n="linuxNote">Dale permiso de ejecución (chmod +x) y ábrelo. Para PC Intel/AMD.</span></span>
@@ -3193,6 +3209,42 @@ document.addEventListener("keydown", function(e){
   if (["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"," ","PageUp","PageDown","Home","End"].indexOf(e.key) >= 0)
     e.preventDefault();
 }, true);
+/* Fullscreen guard (Steam Deck web browser): pressing Start/Select
+   in fullscreen shrank/exited the game. If fullscreen drops while a
+   Retro game is running AND Select/Start is currently held (tap or
+   hold under the 2s exit), re-enter fullscreen on the game element.
+   A plain Esc exit (no pad buttons held) is respected. */
+var retroFsGuardAt = 0;
+function retroPadSelectStartHeld(){
+  try{
+    var pads = navigator.getGamepads ? navigator.getGamepads() : [];
+    for (var i=0;i<pads.length;i++){
+      var p = pads[i]; if (!p || !p.connected || !p.buttons) continue;
+      var b8 = p.buttons[8], b9 = p.buttons[9];
+      if ((b8 && (b8.pressed || b8.value>0.5)) || (b9 && (b9.pressed || b9.value>0.5))) return true;
+    }
+  }catch(e){}
+  return false;
+}
+document.addEventListener("fullscreenchange", function(){
+  if (!retroPlaying || document.fullscreenElement) return;
+  if (!retroPadSelectStartHeld()) return;
+  var now = Date.now();
+  if (now - retroFsGuardAt < 1500) return;
+  retroFsGuardAt = now;
+  var g = $("novaRetroGame");
+  if (g && g.requestFullscreen){
+    try{ var pr = g.requestFullscreen(); if (pr && pr.catch) pr.catch(function(){}); }catch(e){}
+  }
+});
+window.addEventListener("resize", function(){
+  if (!retroPlaying) return;
+  var fs = document.fullscreenElement || document.webkitFullscreenElement;
+  var g = $("novaRetroGame");
+  if (fs && g && (fs === g || fs.contains(g))){
+    g.style.width = "100%"; g.style.height = "100%";
+  }
+});
 function retroShowError(){
   var err = $("retroError");
   if (err){ err.textContent = t("retroLoadError"); err.hidden = false; }
@@ -3348,8 +3400,13 @@ function retroExitHint(show){
       el.id = "retroExitHold";
       el.setAttribute("role","status");
       el.style.cssText = "position:fixed;left:50%;transform:translateX(-50%);bottom:76px;z-index:130;background:#1b2440;color:#fff;padding:12px 18px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.45);font-weight:700;pointer-events:none;text-align:center";
-      document.body.appendChild(el);
     }
+    /* Keep the hint INSIDE the fullscreen element: inserting/mutating
+       DOM outside it while fullscreen can make some browsers
+       (Steam Deck web browser) drop/shrink fullscreen on
+       Start/Select presses. */
+    var host = document.fullscreenElement || document.webkitFullscreenElement || document.body;
+    if (el.parentNode !== host) host.appendChild(el);
     el.textContent = t("retroExitHold");
     el.hidden = false;
   } else if (el) el.hidden = true;
@@ -3444,12 +3501,13 @@ function padScan(){
     seenNow[key] = true;
     if (!padSeen[key]){
       padSeen[key] = true;
-      showToast(fmt("padConnected", {name:padName(pad.id)}));
+      if (!(retroPlaying && (document.fullscreenElement || document.webkitFullscreenElement)))
+        showToast(fmt("padConnected", {name:padName(pad.id)}));
     }
   });
   Object.keys(padSeen).forEach(function(k){ if (!seenNow[k]) delete padSeen[k]; });
   var status = $("retroPadStatus");
-  if (status){
+  if (status && !(retroPlaying && (document.fullscreenElement || document.webkitFullscreenElement))){
     var text = found
       ? fmt("padStatusOn", {name:padName(found.id)})
       : t("padStatusOff");
