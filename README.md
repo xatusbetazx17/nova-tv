@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.8)
+## Downloads (v1.1.9)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.8/Nova-TV-1.1.8.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.8/Nova-TV-1.1.8-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.9/Nova-TV-1.1.9.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.9/Nova-TV-1.1.9-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -67,7 +67,7 @@ OpenAI, Claude, DeepSeek, Groq, Mistral or OpenRouter) for natural
 requests by voice or text. The key stays on the client's device.
 Without a key, basic voice/text commands are free.
 
-New on the web (apps need a rebuild to include it): a "🕹️ Retro" section
+New in v1.1.9 (web, Android and Linux): a "🕹️ Retro" section
 with a bring-your-own-game emulator (EmulatorJS; Nova TV provides no
 games - use only games you legally own; your file stays on your device),
 paid cloud-gaming official links in Games (Boosteroid, NVIDIA GeForce
