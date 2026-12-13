@@ -73,6 +73,12 @@ is forced to the full screen, the hold-to-exit hint renders inside
 the fullscreen element, and if fullscreen drops while Select/Start
 is held (tap or hold under 2s) the game re-enters fullscreen. A
 plain Esc exit is respected; holding Select+Start 2s still exits.
+Retro save states can sync to your account for small consoles
+(NES, SNES, Genesis, Master System, Game Gear, GB/GBC, GBA;
+max 10 saves, 700KB each) and every system can download/upload a
+.state file manually (N64/PS1 are local/manual only). ROMs are
+never uploaded. Cloud saves need the updated Firestore rules
+(firestore.rules.txt) published in the Firebase console.
 
 New in v1.1.13: exiting a Retro game with the controller now
 requires HOLDING Select+Start for 2 seconds (with an on-screen

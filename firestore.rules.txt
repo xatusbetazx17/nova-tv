@@ -7,6 +7,10 @@
 //                        profiles, profilesUpdatedAt,
 //                        referralCode, referredBy, referralCount,
 //                        referralBonusGranted }
+//        users/{uid}/retroSaves/{id} = { core, game, stateB64, size,
+//                        updatedAt }  (Retro save states, owner-only,
+//                        small consoles only, <=700KB state, the app
+//                        caps at 10 saves/account; ROMs never upload)
 //        paymentClaims/{id} = { uid, email, plan, amount, days,
 //                        txnId, status, referredBy, createdAt,
 //                        doneAt }  ("Ya pagué" notices; admin activates)
@@ -98,6 +102,24 @@ service cloud.firestore {
             && validListFields(request.resource.data));
 
       allow delete: if isAdmin();
+
+      // Retro save states: owner-only. Small consoles only, strict
+      // size cap (stateB64 <= 960000 chars ~ 700KB raw state).
+      match /retroSaves/{saveId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(
+               ['core', 'game', 'stateB64', 'size', 'updatedAt'])
+          && request.resource.data.core in
+               ['nes', 'snes', 'segaMD', 'segaMS', 'segaGG', 'gb', 'gba']
+          && request.resource.data.game is string
+          && request.resource.data.game.size() <= 128
+          && request.resource.data.stateB64 is string
+          && request.resource.data.stateB64.size() <= 960000
+          && request.resource.data.size is number
+          && request.resource.data.size <= 716800
+          && request.resource.data.updatedAt is number;
+      }
     }
 
     match /paymentClaims/{claimId} {
