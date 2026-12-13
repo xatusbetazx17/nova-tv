@@ -66,3 +66,13 @@ optional AI assistant that uses the client's own API key (Gemini,
 OpenAI, Claude, DeepSeek, Groq, Mistral or OpenRouter) for natural
 requests by voice or text. The key stays on the client's device.
 Without a key, basic voice/text commands are free.
+
+New on the web (apps need a rebuild to include it): a "🕹️ Retro" section
+with a bring-your-own-game emulator (EmulatorJS; Nova TV provides no
+games - use only games you legally own; your file stays on your device),
+paid cloud-gaming official links in Games (Boosteroid, NVIDIA GeForce
+NOW, Xbox Cloud Gaming, PlayStation Plus, Amazon Luna, Shadow PC - you
+pay on their official page with your own account), and full gamepad
+support (D-pad/stick navigate, A = OK, B = Back, X = favorite,
+Y = guide, L/R = channel prev/next, Start = play/pause; in Retro games
+the controller belongs to the game, Select+Start exits).
