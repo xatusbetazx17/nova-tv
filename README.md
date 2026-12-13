@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.6)
+## Downloads (v1.1.7)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.6/Nova-TV-1.1.6.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.6/Nova-TV-1.1.6-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.7/Nova-TV-1.1.7.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.7/Nova-TV-1.1.7-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -49,3 +49,12 @@ screen ($4.99/month, $12.99/3 months, $39.99/year; the channels
 are free - you pay for the app and support), plus a small price
 line on the login screen. Nova TV is family-safe:
 no adult section, only free legal channels and official services.
+
+New in v1.1.7: selectable payment plans with the PayPal amount
+pre-filled and WhatsApp support on the payment screen; new
+official-link sections Series, Audiobooks, Books and Podcasts
+(legal services only, availability varies by country); profile
+customization (avatar and color picker, kids profile, language
+per profile, "Who's watching?" screen); referrals (invite link,
+7 free days when your guest pays) and a "Ya pagué" payment
+notice so activation is faster. Family-safe, no adult section.
