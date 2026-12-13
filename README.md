@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.1.12)
+## Downloads (v1.1.13)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.12/Nova-TV-1.1.12.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.12/Nova-TV-1.1.12-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.13/Nova-TV-1.1.13.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.1.13/Nova-TV-1.1.13-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -67,11 +67,17 @@ OpenAI, Claude, DeepSeek, Groq, Mistral or OpenRouter) for natural
 requests by voice or text. The key stays on the client's device.
 Without a key, basic voice/text commands are free.
 
+New in v1.1.13: exiting a Retro game with the controller now
+requires HOLDING Select+Start for 2 seconds (with an on-screen
+"keep holding to exit" hint), so quick Select/Start taps reach the
+game normally - many games open their save/menu screens with those
+buttons. The Close game button still exits instantly.
+
 New in v1.1.12: Retro controller fixes - a controller connected before
 the app opens (e.g. via a dock on Steam Deck) is now detected and
 assigned to player 1, the Retro panel shows the detected controller,
 and while a game is running app navigation/scroll are fully suspended
-(only Select+Start exits). Bottom game menu: save/load, cheats,
+(only holding Select+Start 2s exits). Bottom game menu: save/load, cheats,
 settings, fullscreen. Retro, cloud gaming and gamepad as in v1.1.10:
 a "🕹️ Retro" section
 with a bring-your-own-game emulator (EmulatorJS; Nova TV provides no
@@ -81,4 +87,4 @@ NOW, Xbox Cloud Gaming, PlayStation Plus, Amazon Luna, Shadow PC - you
 pay on their official page with your own account), and full gamepad
 support (D-pad/stick navigate, A = OK, B = Back, X = favorite,
 Y = guide, L/R = channel prev/next, Start = play/pause; in Retro games
-the controller belongs to the game, Select+Start exits).
+the controller belongs to the game, hold Select+Start 2s to exit).
