@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.3.1)
+## Downloads (v1.3.2)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.1/Nova-TV-1.3.1.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.1/Nova-TV-1.3.1-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.2/Nova-TV-1.3.2.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.2/Nova-TV-1.3.2-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -113,4 +113,4 @@ New in v1.2.0: QR share code (downloadable PNG), admin announcement banner, expi
 
 New in v1.3.0: TV-mode interface reorganized like a classic TV guide - top Buscar/Categorías/País bar, featured hero with Ver ahora, large bottom tile menu (Películas, Series, Canales TV, Radio, Mi lista, Fe, Configuración), and a channel browser with a numbered list on the left (number, favorite star, logo, country prefix) and the preview player on the right with channel number/name, favorite toggle and Programación (now/next EPG where available). Presentation only: all existing sections, accounts, pricing and features are unchanged, and the phone/PC layout is unchanged. All in 26 languages.
 
-New in v1.3.1: intuitive Categories menu on PC, phone and TV - tap "Categorías" to see every category/section in one clear grid with icon, name and count (countries with flags), current category highlighted. D-pad/gamepad navigable on TV, touch/mouse on phone/PC, Back/close returns focus; kids profile only sees its allowed categories. Everything else is unchanged. All in 26 languages.
+New in v1.3.2: fullscreen black-screen fix (player fills the whole screen incl. Steam Deck 16:10; sleep-timer dialogs now show inside fullscreen instead of an invisible/black screen; countdown no longer mutates outside-fullscreen DOM twice a second). Previous v1.3.1: intuitive Categories menu on PC, phone and TV - tap "Categorías" to see every category/section in one clear grid with icon, name and count (countries with flags), current category highlighted. D-pad/gamepad navigable on TV, touch/mouse on phone/PC, Back/close returns focus; kids profile only sees its allowed categories. Everything else is unchanged. All in 26 languages.
