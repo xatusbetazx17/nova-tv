@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.5.1)
+## Downloads (v1.5.2)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.1/Nova-TV-1.5.1.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.1/Nova-TV-1.5.1-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.2/Nova-TV-1.5.2.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.2/Nova-TV-1.5.2-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.5.2: controller volume and channel are now separate buttons so volume never changes the channel by accident: L1/R1 = previous/next channel only, L2/R2 = volume down/up only (hold to repeat, on-screen % shown), right stick up/down = volume. In the player D-pad Left/Right = volume and Up/Down = channel (movies keep Left/Right seek). Keyboard Volume keys and +/- also work. New config option: hide or show the top bar in Steam Deck fullscreen (persisted, hide by default). Notes in all 26 languages.
 
 New in v1.5.1: Steam Deck / Big Picture mode. Add the Linux AppImage to Steam as a non-Steam game and launch it in Game Mode: Nova TV detects Gamescope/Steam Deck (or --deck in Steam launch options), starts fullscreen with TV mode, and Ampliar/Retro fullscreen fills the screen inside the app without a second Gamescope fullscreen. Emulator controls work as before; Retro games auto-fill on start in Deck mode. Normal Linux desktop launches are unchanged (windowed, no Deck mode) unless you tap the Steam Deck button. Note in all 26 languages.
 
