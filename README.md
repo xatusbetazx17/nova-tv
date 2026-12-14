@@ -7,13 +7,23 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.3.9)
+## Downloads (v1.4.0)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.9/Nova-TV-1.3.9.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.9/Nova-TV-1.3.9-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.0/Nova-TV-1.4.0.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.0/Nova-TV-1.4.0-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.4.0: Retro adds TurboGrafx-16/PC Engine, Neo Geo Pocket/Color
+and WonderSwan/Color (bring your own legally owned game; Nova TV provides
+no games or ROM links; kids profile excluded). A power note in the Retro
+panel explains light systems run well on Fire Stick, while Wii, GameCube,
+PSP and Dreamcast are not included and need a PC or a powerful Android box
+like NVIDIA Shield (~$200-250); a Fire Stick or cheap Chinese TV box will
+not run Wii well. New systems save locally or with a manual .state file
+(cloud saves remain for the previously allowed small consoles). All in
+26 languages.
 
 Includes free legal channels by country (Dominican Republic first, plus
 Puerto Rico, Mexico, Spain, Colombia, Argentina and more), international
