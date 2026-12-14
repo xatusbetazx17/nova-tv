@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.4.4)
+## Downloads (v1.4.5)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.4/Nova-TV-1.4.4.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.4/Nova-TV-1.4.4-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.5/Nova-TV-1.4.5.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.5/Nova-TV-1.4.5-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.4.5: Drink the Ocean added to Games as a text-only shortcut to the official free browser game at https://mana.gs/game/drink-the-ocean (drink the ocean with a straw, sell treasures and buy bigger straws; 1-4 players, best in a desktop/PC browser). It opens outside Nova TV; no game or logo is embedded or copied. Description in all 26 languages.
 
 New in v1.4.4: the Retro panel now clearly states which systems save to the cloud (only NES, SNES, Genesis/Mega Drive, Master System, Game Gear, Game Boy/Color and GBA, saved to your account) and that every other system saves only on the device or with a manual .state file, in all 26 languages.
 
