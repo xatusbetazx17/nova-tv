@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.5.3)
+## Downloads (v1.5.4)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.3/Nova-TV-1.5.3.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.3/Nova-TV-1.5.3-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.4/Nova-TV-1.5.4.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.4/Nova-TV-1.5.4-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.5.4: iPhone mode, auto-detected in any iOS browser (Safari, Chrome, Firefox, Edge - all WebKit) on iPhone/iPod only; Android, desktop, TV and Steam Deck unchanged. Big touch targets, one-row scrollable header, sticky search, bottom thumb navigation (Home, Categories, Search, Favorites, Retro), safe-area padding and no input zoom. Retro fills the whole screen as a fixed layer (iPhone has no element fullscreen) with oversized EmulatorJS touch controls, no page scroll/pinch while playing and a floating Close button; landscape plays best. Strings in all 26 languages.
 
 New in v1.5.3: Mana games in Games - catalog card for Mana's official page (all their games) plus Butterfingers, Every Last Grain, Tornado Watch, Big Ice, Pawn It! and Hairy Guy as text-only official links (horror titles not listed as cards; kids profile sees Games). Steam Deck fix: Drink the Ocean and Mana games now open INSIDE Nova in Deck mode (before they opened in the system browser, outside Steam Input, so Deck controls did nothing). They are keyboard+mouse games with no built-in controller support, so Nova translates the gamepad to keyboard/mouse (left stick WASD, right stick look, A jump/click, B Esc, X E, Y F, R2 mouse hold, L2 Shift, Start Enter, D-pad arrows; trackpads work as mouse). Honest limit: translation, not native support. Normal Linux unchanged. Notes in all 26 languages.
 
