@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.5.2)
+## Downloads (v1.5.3)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.2/Nova-TV-1.5.2.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.2/Nova-TV-1.5.2-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.3/Nova-TV-1.5.3.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.3/Nova-TV-1.5.3-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.5.3: Mana games in Games - catalog card for Mana's official page (all their games) plus Butterfingers, Every Last Grain, Tornado Watch, Big Ice, Pawn It! and Hairy Guy as text-only official links (horror titles not listed as cards; kids profile sees Games). Steam Deck fix: Drink the Ocean and Mana games now open INSIDE Nova in Deck mode (before they opened in the system browser, outside Steam Input, so Deck controls did nothing). They are keyboard+mouse games with no built-in controller support, so Nova translates the gamepad to keyboard/mouse (left stick WASD, right stick look, A jump/click, B Esc, X E, Y F, R2 mouse hold, L2 Shift, Start Enter, D-pad arrows; trackpads work as mouse). Honest limit: translation, not native support. Normal Linux unchanged. Notes in all 26 languages.
 
 New in v1.5.2: controller volume and channel are now separate buttons so volume never changes the channel by accident: L1/R1 = previous/next channel only, L2/R2 = volume down/up only (hold to repeat, on-screen % shown), right stick up/down = volume. In the player D-pad Left/Right = volume and Up/Down = channel (movies keep Left/Right seek). Keyboard Volume keys and +/- also work. New config option: hide or show the top bar in Steam Deck fullscreen (persisted, hide by default; in show mode it auto-hides after ~3s like the player/volume bar and reappears on mouse move, touch, key or gamepad activity). Notes in all 26 languages.
 
