@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.3.6)
+## Downloads (v1.3.7)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.6/Nova-TV-1.3.6.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.6/Nova-TV-1.3.6-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.7/Nova-TV-1.3.7.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.7/Nova-TV-1.3.7-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -21,7 +21,7 @@ channels (DW, RTVE 24h, ABC News, Al Jazeera, TRT World, Bloomberg,
 Red Bull TV, NASA TV, Arirang), free public-domain movies, an Anime
 category, an "Apps" section with shortcuts that open the official
 apps/websites of third-party services (YouTube, Netflix, Prime Video,
-Disney+, Max, Hulu, Pluto TV, Tubi, Spotify, Twitch, Crunchyroll;
+Disney+, Max, Hulu, Pluto TV, Tubi, Spotify, Twitch, Crunchyroll, Telemundo;
 you sign in with your own account - Nova TV is not affiliated with
 them), search and favorites. The country/movie lists update
 automatically from channels.json in this repo.
@@ -122,4 +122,4 @@ channel starts, a settings checkbox in the profile modal to turn
 if the browser blocks autoplay with sound. All in 26 languages.
 Everything else is unchanged.
 
-New in v1.3.6: Browser section (separate from My list) with search box, voice search where supported, manual typing, quick shortcuts and saved favorites, and an Ask-the-AI entry point using the optional BYOK assistant; pages open outside Nova TV in the device browser, full screen. Excluded from the kids profile. Previous: player controls auto-hide - the option bar over the video fades out after about 3 seconds without activity (fullscreen, TV preview and normal playback) and reappears on mouse move, touch, key, D-pad or gamepad input; the cursor also hides in fullscreen. Controls stay visible while a menu/modal is open, playback is paused or loading, or the volume slider is being adjusted. Everything else is unchanged, in 26 languages.
+New in v1.3.7: Telemundo added as an official-link shortcut in Apps and Series (opens telemundo.com, the official site/app, with your own account; no live stream is embedded in Nova TV). Excluded from the kids profile. All in 26 languages. Previous v1.3.6: Browser section (separate from My list) with search box, voice search where supported, manual typing, quick shortcuts and saved favorites, and an Ask-the-AI entry point using the optional BYOK assistant; pages open outside Nova TV in the device browser, full screen. Excluded from the kids profile. Previous: player controls auto-hide - the option bar over the video fades out after about 3 seconds without activity (fullscreen, TV preview and normal playback) and reappears on mouse move, touch, key, D-pad or gamepad input; the cursor also hides in fullscreen. Controls stay visible while a menu/modal is open, playback is paused or loading, or the volume slider is being adjusted. Everything else is unchanged, in 26 languages.
