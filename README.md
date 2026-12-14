@@ -7,23 +7,23 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.4.0)
+## Downloads (v1.4.1)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.0/Nova-TV-1.4.0.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.0/Nova-TV-1.4.0-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.1/Nova-TV-1.4.1.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.1/Nova-TV-1.4.1-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
 
-New in v1.4.0: Retro adds TurboGrafx-16/PC Engine, Neo Geo Pocket/Color
-and WonderSwan/Color (bring your own legally owned game; Nova TV provides
-no games or ROM links; kids profile excluded). A power note in the Retro
-panel explains light systems run well on Fire Stick, while Wii, GameCube,
-PSP and Dreamcast are not included and need a PC or a powerful Android box
-like NVIDIA Shield (~$200-250); a Fire Stick or cheap Chinese TV box will
-not run Wii well. New systems save locally or with a manual .state file
-(cloud saves remain for the previously allowed small consoles). All in
-26 languages.
+New in v1.4.1: Retro adds Atari 2600, Atari 7800, ColecoVision, Atari
+Lynx, Virtual Boy, Atari Jaguar, Nintendo DS and Sega Saturn (bring your
+own legally owned game; Nova TV provides no games or ROM links; kids
+profile excluded). An honest power note in the Retro panel says light
+systems run well on Fire Stick, Nintendo 64/PS1/DS/Jaguar/Saturn want a
+PC or powerful Android box like NVIDIA Shield (~$200-250) and may run
+slow on Fire Stick, and Wii, GameCube, PSP, Dreamcast and PS2 onward are
+NOT included and do not run well in a browser. New systems save locally
+or with a manual .state file. All in 26 languages.
 
 Includes free legal channels by country (Dominican Republic first, plus
 Puerto Rico, Mexico, Spain, Colombia, Argentina and more), international
