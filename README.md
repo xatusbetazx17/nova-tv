@@ -7,15 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.4.9)
+## Downloads (v1.5.0)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.9/Nova-TV-1.4.9.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.9/Nova-TV-1.4.9-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.0/Nova-TV-1.5.0.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.0/Nova-TV-1.5.0-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
 
-New in v1.4.9: Steam Deck Short dramas no longer go black when touching pause/play/minimize inside the drama. Nova control bar/wake strip no longer overlays the drama controls, auto-hide is inert while a drama is open, picture-in-picture is not delegated to the drama iframe (use Nova Ampliar for fullscreen), and the iframe surface is repainted after inner-player interactions and fullscreen changes.
+New in v1.5.0: Steam Deck Short dramas no longer go black when touching pause/play/minimize inside the drama. Nova control bar/wake strip no longer overlays the drama controls, auto-hide is inert while a drama is open, picture-in-picture is not delegated to the drama iframe (use Nova Ampliar for fullscreen), and the iframe surface is repainted after inner-player interactions and fullscreen changes.
 
 New in v1.4.7: Short dramas now has an intuitive control bar like channels: mute, volume −/slider/+ with %, sleep timer (with countdown) and a direct Favorites button. Honest limit in all 26 languages: the slider/timer control Nova TV; inside an external drama app, volume is controlled by your phone/TV buttons and that app, and the timer cannot close the external app.
 
