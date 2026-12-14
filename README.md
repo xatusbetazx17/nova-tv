@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.4.1)
+## Downloads (v1.4.2)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.1/Nova-TV-1.4.1.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.1/Nova-TV-1.4.1-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.2/Nova-TV-1.4.2.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.2/Nova-TV-1.4.2-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.4.2: a Short dramas section (DramaBox, ReelShort, ShortMax, GoodShort, DramaWave and My Drama) with text-only shortcuts to each official site/app; episodes open outside Nova TV with your own account, some free and others coins/subscription on that service; favoritable, kids profile excluded, 26 languages.
 
 New in v1.4.1: Retro adds Atari 2600, Atari 7800, ColecoVision, Atari
 Lynx, Virtual Boy, Atari Jaguar, Nintendo DS and Sega Saturn (bring your
