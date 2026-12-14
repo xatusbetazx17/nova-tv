@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.4.6)
+## Downloads (v1.4.7)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.6/Nova-TV-1.4.6.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.6/Nova-TV-1.4.6-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.7/Nova-TV-1.4.7.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.7/Nova-TV-1.4.7-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.4.7: Short dramas now has an intuitive control bar like channels: mute, volume −/slider/+ with %, sleep timer (with countdown) and a direct Favorites button. Honest limit in all 26 languages: the slider/timer control Nova TV; inside an external drama app, volume is controlled by your phone/TV buttons and that app, and the timer cannot close the external app.
 
 New in v1.4.6: PineDrama (TikTok's official short-drama app, 18+) added first in Short dramas as a text-only shortcut to its official page https://shortdrama.tiktok.com to download it; it opens outside Nova TV, no episodes or logo embedded/copied. Every drama card can be starred ☆ into Favorites and opened directly from there, faster; the Short dramas note now says so. Kids profile excluded. Description and favorites note in all 26 languages.
 
