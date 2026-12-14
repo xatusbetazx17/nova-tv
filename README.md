@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.4.7)
+## Downloads (v1.4.8)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.7/Nova-TV-1.4.7.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.7/Nova-TV-1.4.7-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.8/Nova-TV-1.4.8.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.8/Nova-TV-1.4.8-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.4.8: Steam Deck black fullscreen in Short dramas fixed. Dramas now open inside the Nova TV player (official site, your own account) so Ampliar/fullscreen uses Nova's player fullscreen like channels, with a fullscreen button in the drama control bar; if nothing is playing, fullscreen shows the whole page instead of an empty black player. My Drama blocks embedding, so it still opens externally. Linux/AppImage no longer double-toggles window fullscreen during the HTML fullscreen transition (Gamescope race).
 
 New in v1.4.7: Short dramas now has an intuitive control bar like channels: mute, volume −/slider/+ with %, sleep timer (with countdown) and a direct Favorites button. Honest limit in all 26 languages: the slider/timer control Nova TV; inside an external drama app, volume is controlled by your phone/TV buttons and that app, and the timer cannot close the external app.
 
