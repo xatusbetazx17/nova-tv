@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.4.2)
+## Downloads (v1.4.3)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.2/Nova-TV-1.4.2.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.2/Nova-TV-1.4.2-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.3/Nova-TV-1.4.3.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.4.3/Nova-TV-1.4.3-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.4.3: the Retro panel now clearly states which systems save to the cloud (only NES, SNES, Genesis/Mega Drive, Master System, Game Gear, Game Boy/Color and GBA, saved to your account) and that every other system saves only on the device or with a manual .state file, in all 26 languages.
 
 New in v1.4.2: a Short dramas section (DramaBox, ReelShort, ShortMax, GoodShort, DramaWave and My Drama) with text-only shortcuts to each official site/app; episodes open outside Nova TV with your own account, some free and others coins/subscription on that service; favoritable, kids profile excluded, 26 languages.
 
