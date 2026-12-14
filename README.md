@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.5.0)
+## Downloads (v1.5.1)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.0/Nova-TV-1.5.0.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.0/Nova-TV-1.5.0-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.1/Nova-TV-1.5.1.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.1/Nova-TV-1.5.1-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.5.1: Steam Deck / Big Picture mode. Add the Linux AppImage to Steam as a non-Steam game and launch it in Game Mode: Nova TV detects Gamescope/Steam Deck (or --deck in Steam launch options), starts fullscreen with TV mode, and Ampliar/Retro fullscreen fills the screen inside the app without a second Gamescope fullscreen. Emulator controls work as before; Retro games auto-fill on start in Deck mode. Normal Linux desktop launches are unchanged (windowed, no Deck mode) unless you tap the Steam Deck button. Note in all 26 languages.
 
 New in v1.5.0: Steam Deck Short dramas no longer go black when touching pause/play/minimize inside the drama. Nova control bar/wake strip no longer overlays the drama controls, auto-hide is inert while a drama is open, picture-in-picture is not delegated to the drama iframe (use Nova Ampliar for fullscreen), and the iframe surface is repainted after inner-player interactions and fullscreen changes.
 
