@@ -865,7 +865,12 @@
      Hide (default): header gone in Deck fullscreen. Show: header
      overlays the fullscreen layer so it stays reachable. */
   body.deck-fs-open.deck-hide-header #appHeader{display:none!important}
-  body.deck-fs-open:not(.deck-hide-header) #appHeader{position:fixed;top:0;left:0;right:0;z-index:1001}
+  body.deck-fs-open:not(.deck-hide-header) #appHeader{position:fixed;top:0;left:0;right:0;z-index:1001;
+    transition:opacity .35s ease,transform .35s ease}
+  /* Show mode auto-hides like the volume/player bar (~3s idle) and
+     reappears on mouse move / touch / key / gamepad activity. */
+  body.deck-fs-open.deck-header-idle:not(.deck-hide-header) #appHeader{
+    opacity:0;transform:translateY(-100%);pointer-events:none}
 </style>
 </head>
 <body class="locked">
@@ -4687,6 +4692,29 @@ try{ deckHideHeader = localStorage.getItem("novatv-deck-hide-header") !== "0"; }
 function applyDeckHeader(){
   document.body.classList.toggle("deck-hide-header", deckHideHeader);
   var c = $("deckHideHeaderChk"); if (c) c.checked = deckHideHeader;
+  if (deckHideHeader) document.body.classList.remove("deck-header-idle");
+  else deckHeaderActivity();
+}
+var deckHeaderTimer = null, deckHeaderAt = 0;
+function deckHeaderActivity(){
+  if (!deckFsEl || deckHideHeader) return;
+  var now = Date.now();
+  var idle = document.body.classList.contains("deck-header-idle");
+  if (!idle && now - deckHeaderAt < 250) return; /* mousemove throttle */
+  deckHeaderAt = now;
+  document.body.classList.remove("deck-header-idle");
+  if (deckHeaderTimer) clearTimeout(deckHeaderTimer);
+  deckHeaderTimer = setTimeout(deckHeaderMaybeHide, 3000);
+}
+function deckHeaderMaybeHide(){
+  deckHeaderTimer = null;
+  if (!deckFsEl || deckHideHeader) return;
+  var h = $("appHeader");
+  var blocked = (h && h.contains(document.activeElement))
+    || document.querySelector(".modal-backdrop:not([hidden])")
+    || (typeof video !== "undefined" && video && video.paused);
+  if (blocked){ deckHeaderTimer = setTimeout(deckHeaderMaybeHide, 1000); return; }
+  document.body.classList.add("deck-header-idle");
 }
 function deckDetected(){
   var q = ""; try{ q = window.location.search || ""; }catch(e){}
@@ -4706,6 +4734,7 @@ function deckFsEnter(el){
   document.body.classList.add("deck-fs-open");
   try{ if (el === $("playerCard")) video.controls = false; }catch(e){}
   if (typeof showControls === "function") showControls();
+  deckHeaderActivity();
   try{ el.focus({preventScroll:true}); }catch(e){}
   return el;
 }
@@ -4713,6 +4742,8 @@ function deckFsExit(){
   if (!deckFsEl) return false;
   deckFsEl.classList.remove("deck-fs"); deckFsEl = null;
   document.body.classList.remove("deck-fs-open");
+  document.body.classList.remove("deck-header-idle");
+  if (deckHeaderTimer){ clearTimeout(deckHeaderTimer); deckHeaderTimer = null; }
   try{ video.controls = !(typeof tvMode !== "undefined" && tvMode); }catch(e){}
   return true;
 }
@@ -4733,6 +4764,10 @@ function applyDeckMode(on, persist){
     deckHideHeader = hc.checked;
     try{ localStorage.setItem("novatv-deck-hide-header", deckHideHeader ? "1" : "0"); }catch(e){}
     applyDeckHeader();
+  });
+  ["mousemove","pointerdown","touchstart","wheel"].forEach(function(ev){
+    document.addEventListener(ev, function(){ deckHeaderActivity(); },
+      {passive:true, capture:true});
   });
   var b = $("deckBtn");
   if (b) b.addEventListener("click", function(){
@@ -4784,6 +4819,7 @@ function controlsBlocked(){
 function showControls(){
   if (typeof dramaFrame === "function" && dramaFrame()) return;
   $("playerCard").classList.remove("controls-hidden");
+  if (typeof deckHeaderActivity === "function") deckHeaderActivity();
   scheduleControlsHide();
 }
 function scheduleControlsHide(){
@@ -4795,6 +4831,7 @@ function hideControls(){
   if (!controlsRelevant()) return;
   if (controlsBlocked()){ controlsHideTimer = setTimeout(hideControls, 1000); return; }
   $("playerCard").classList.add("controls-hidden");
+  if (typeof deckHeaderMaybeHide === "function") deckHeaderMaybeHide();
 }
 function controlsActivity(){
   if (!controlsRelevant()) return;
