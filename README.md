@@ -7,10 +7,10 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.3.4)
+## Downloads (v1.3.5)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.4/Nova-TV-1.3.4.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.4/Nova-TV-1.3.4-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.5/Nova-TV-1.3.5.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.3.5/Nova-TV-1.3.5-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
@@ -121,3 +121,5 @@ channel starts, a settings checkbox in the profile modal to turn
 "Sound on at start" on or off, and a tap/OK-to-enable-sound fallback
 if the browser blocks autoplay with sound. All in 26 languages.
 Everything else is unchanged.
+
+New in v1.3.5: player controls auto-hide - the option bar over the video fades out after about 3 seconds without activity (fullscreen, TV preview and normal playback) and reappears on mouse move, touch, key, D-pad or gamepad input; the cursor also hides in fullscreen. Controls stay visible while a menu/modal is open, playback is paused or loading, or the volume slider is being adjusted. Everything else is unchanged, in 26 languages.
