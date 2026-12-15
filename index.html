@@ -1069,7 +1069,7 @@
           <b class="mono" id="paypalEmail">colladomarcelo11@gmail.com</b></p>
         <div class="pay-actions">
           <button class="btn" id="copyPaypalBtn" type="button">📋 <span data-i18n="copyEmail">Copiar correo</span></button>
-          <a class="btn primary" id="paypalBtn" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick-subscriptions&amp;business=colladomarcelo11%40gmail.com&amp;item_name=Nova%20TV%203%20meses&amp;currency_code=USD&amp;a3=12.99&amp;p3=3&amp;t3=M&amp;src=1&amp;no_shipping=1" target="_blank" rel="noopener"><span id="paypalBtnLabel">Pagar $12.99 con PayPal</span></a>
+          <a class="btn primary" id="paypalBtn" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick-subscriptions&amp;business=colladomarcelo11%40gmail.com&amp;item_name=Nova%20TV%203%20meses&amp;currency_code=USD&amp;a3=12.99&amp;p3=3&amp;t3=M&amp;src=1&amp;no_shipping=1&amp;notify_url=https%3A%2F%2Fnova-paypal-ipn.xatusbetazx17.workers.dev%2F" target="_blank" rel="noopener"><span id="paypalBtnLabel">Pagar $12.99 con PayPal</span></a>
         </div>
         <p class="pay-instructions" data-i18n="subAutoNote">Suscripción con renovación automática en PayPal: se cobra solo cada período y puedes cancelarla cuando quieras desde tu cuenta PayPal.</p>
         <p class="pay-instructions" data-i18n="payInstructions">Paga por PayPal y luego contacta al administrador con el correo de tu cuenta para activar tu acceso. La activación es manual.</p>
@@ -2886,9 +2886,9 @@ function renderPlanSelection(){
   if (btn){
     var amt = selectedPlan.price.replace("$","");
     /* Automatic PayPal subscription (renews itself; client can cancel
-       in PayPal). custom = Nova uid so the IPN worker (tools/
-       paypal-ipn-worker.js, prepared, not yet deployed) can activate
-       the right account when Marcelo deploys it for free. */
+       in PayPal). custom = Nova uid and notify_url = the deployed
+       Cloudflare IPN worker, so a completed payment activates the
+       right account automatically. */
     var period = selectedPlan.id === "year" ? {p3:1, t3:"Y"}
       : selectedPlan.id === "quarter" ? {p3:3, t3:"M"} : {p3:1, t3:"M"};
     btn.href = "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick-subscriptions"
@@ -2899,6 +2899,7 @@ function renderPlanSelection(){
       + "&p3=" + period.p3 + "&t3=" + period.t3 + "&src=1&no_shipping=1"
       + "&custom=" + encodeURIComponent((currentUser && currentUser.uid) || "")
       + "&return=" + encodeURIComponent("https://xatusbetazx17.github.io/nova-tv/?paid=1")
+      + "&notify_url=" + encodeURIComponent("https://nova-paypal-ipn.xatusbetazx17.workers.dev/")
       + "&cancel_return=" + encodeURIComponent("https://xatusbetazx17.github.io/nova-tv/");
   }
 }

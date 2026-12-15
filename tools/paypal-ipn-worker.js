@@ -1,10 +1,8 @@
-/* Nova TV - PayPal IPN worker (PREPARED, not deployed yet)
- *
- * Free automatic activation: deploy this as a Cloudflare Worker
- * (free plan), set the secrets below, then add
- *   &notify_url=https://<your-worker>.workers.dev/
- * to the subscription button in index.html (renderPlanSelection).
- * Until then activation stays semi-automatic (Ya pague -> Admin).
+/* Nova TV - PayPal IPN worker (deployed on Cloudflare, free plan)
+ * Live at https://nova-paypal-ipn.xatusbetazx17.workers.dev/
+ * index.html sends it as notify_url on the PayPal subscription
+ * button (renderPlanSelection), so completed subscription payments
+ * activate the Nova account automatically.
  *
  * Secrets (Cloudflare Worker settings, never in GitHub):
  *   FIREBASE_SERVICE_ACCOUNT  JSON of a Firebase service account
