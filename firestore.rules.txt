@@ -13,6 +13,13 @@
 //                        caps at 10 saves/account; ROMs never upload)
 //        config/announcement {text,active,updatedAt}, config/affiliates {links,updatedAt}
 //          (signed-in read, admin write only)
+//        supportThreads/{uid} = { email, updatedAt, unreadForAdmin,
+//                        unreadForUser, lastMessage, lastFrom, status,
+//                        category, meta{version,platform,lang,profile,
+//                        plan} } + messages/{id} = { from, text, ts,
+//                        category }  (in-app support chat v1.6.5:
+//                        owner reads/writes only own thread as
+//                        from:'user', admin replies as from:'admin')
 //        paymentClaims/{id} = { uid, email, plan, amount, days,
 //                        txnId, status, referredBy, createdAt,
 //                        doneAt }  ("Ya pagué" notices; admin activates)
@@ -154,6 +161,97 @@ service cloud.firestore {
       allow read: if isAdmin()
         || (signedIn() && resource.data.uid == request.auth.uid);
       allow update, delete: if isAdmin();
+    }
+
+
+    // In-app support chat (v1.6.5). Owner: own thread only, can
+    // never fake from:'admin', never read others. Admin: full.
+    function validSupportMeta(data) {
+      return !('meta' in data)
+        || (data.meta is map
+            && data.meta.keys().hasOnly(
+                 ['version', 'platform', 'lang', 'profile', 'plan'])
+            && (!('version' in data.meta)
+                || (data.meta.version is string
+                    && data.meta.version.size() <= 64))
+            && (!('platform' in data.meta)
+                || (data.meta.platform is string
+                    && data.meta.platform.size() <= 64))
+            && (!('lang' in data.meta)
+                || (data.meta.lang is string
+                    && data.meta.lang.size() <= 64))
+            && (!('profile' in data.meta)
+                || data.meta.profile in ['kids', 'normal'])
+            && (!('plan' in data.meta)
+                || (data.meta.plan is string
+                    && data.meta.plan.size() <= 64)));
+    }
+    function validSupportThread(data) {
+      return data.keys().hasOnly(
+               ['email', 'updatedAt', 'unreadForAdmin', 'unreadForUser',
+                'lastMessage', 'lastFrom', 'status', 'category', 'meta'])
+        && data.email is string && data.email.size() <= 128
+        && data.updatedAt is number
+        && data.unreadForAdmin is bool
+        && data.unreadForUser is bool
+        && data.lastMessage is string && data.lastMessage.size() <= 200
+        && data.lastFrom in ['user', 'admin']
+        && data.status in ['open', 'closed']
+        && data.category in ['error', 'payment', 'account', 'other']
+        && validSupportMeta(data);
+    }
+    function validSupportMessage(data, from) {
+      return data.keys().hasOnly(['from', 'text', 'ts', 'category'])
+        && data.from == from
+        && data.text is string
+        && data.text.size() >= 1 && data.text.size() <= 1000
+        && data.ts is number
+        && data.category in ['error', 'payment', 'account', 'other'];
+    }
+
+    match /supportThreads/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+
+      // Owner creates own thread by sending the first message.
+      allow create: if isOwner(uid)
+        && validSupportThread(request.resource.data)
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.unreadForAdmin == true
+        && request.resource.data.unreadForUser == false
+        && request.resource.data.lastFrom == 'user'
+        && request.resource.data.status == 'open';
+
+      // Admin: reply / mark read / close / reopen.
+      // Owner: send-update (reopens, flags admin unread) OR
+      // mark-read only (unreadForUser -> false, nothing else).
+      allow update: if (isAdmin()
+            && validSupportThread(request.resource.data))
+        || (isOwner(uid)
+            && validSupportThread(request.resource.data)
+            && request.resource.data.email == request.auth.token.email
+            && ((request.resource.data.diff(resource.data)
+                   .affectedKeys()
+                   .hasOnly(['email', 'updatedAt', 'unreadForAdmin',
+                             'unreadForUser', 'lastMessage', 'lastFrom',
+                             'status', 'category', 'meta'])
+                 && request.resource.data.unreadForAdmin == true
+                 && request.resource.data.unreadForUser == false
+                 && request.resource.data.lastFrom == 'user'
+                 && request.resource.data.status == 'open')
+                || (request.resource.data.diff(resource.data)
+                      .affectedKeys().hasOnly(['unreadForUser'])
+                    && request.resource.data.unreadForUser == false)));
+
+      allow delete: if isAdmin();
+
+      match /messages/{messageId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create: if (isOwner(uid)
+              && validSupportMessage(request.resource.data, 'user'))
+          || (isAdmin()
+              && validSupportMessage(request.resource.data, 'admin'));
+        allow update, delete: if isAdmin();
+      }
     }
 
     // Everything else is closed.
