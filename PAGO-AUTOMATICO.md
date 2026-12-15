@@ -1,8 +1,16 @@
 # Nova TV — Pago automático verdadero: pasos para Marcelo
 
-Hoy (dic 2026) el flujo es **semiautomático**: el cliente paga por PayPal,
-toca **«Ya pagué»** en la app y el aviso aparece en tu panel 👑 Admin;
-tú activas con un toque (30/90/365 días). Esto es así a propósito:
+Actualización v1.5.5 (14 dic 2026): ya tienes **PayPal Business**
+(colladomarcelo11@gmail.com, God First Deals) y el botón de la app ahora
+es **suscripción automática** de PayPal ($4.99/mes, $12.99/3 meses,
+$39.99/año): se renueva sola y el cliente puede cancelarla en PayPal.
+El botón manda `custom` = UID del cliente. La **activación** sigue
+semiautomática (cliente toca «Ya pagué», tú activas en 👑 Admin) hasta
+desplegar el webhook gratis ya preparado en
+`tools/paypal-ipn-worker.js` (Cloudflare Worker free + IPN verificado +
+cuenta de servicio Firebase como secreto; luego se añade `notify_url`
+al botón). Sin ese servidor, cualquier «activación automática» en el
+navegador del cliente se podría falsificar. Esto es así a propósito:
 sin un servidor, cualquier «activación automática» en el navegador del
 cliente se podría falsificar. Las reglas de Firestore mantienen
 `paidUntil`/`active` como campos que **solo el admin** puede escribir.
@@ -37,9 +45,9 @@ de servicio. Dos caminos:
 3. Mismos pasos de PayPal Business/suscripciones de arriba.
 
 ## Qué necesito de ti cuando quieras hacerlo
-- Cuenta PayPal Business activa (la creas tú; nunca compartas tu
-  contraseña ni claves en el chat: van en los secretos de
-  Cloudflare/Firebase).
+- Cuenta PayPal Business activa: HECHO (colladomarcelo11@gmail.com).
+  Nunca compartas tu contraseña ni claves en el chat: van en los
+  secretos de Cloudflare/Firebase.
 - Decidir: ¿suscripción que se renueva sola o pago único por período?
   La suscripción retiene clientes, pero PayPal cobra comisión y el
   cliente puede cancelarla; el pago único es más simple.

@@ -7,13 +7,15 @@ Watch: https://xatusbetazx17.github.io/nova-tv/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
 
-## Downloads (v1.5.4)
+## Downloads (v1.5.5)
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.4/Nova-TV-1.5.4.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.4/Nova-TV-1.5.4-x86_64.AppImage
+- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.5/Nova-TV-1.5.5.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.5/Nova-TV-1.5.5-x86_64.AppImage
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.5.5: PayPal payments now go to the PayPal Business account colladomarcelo11@gmail.com (God First Deals) everywhere in the app - displayed email, copy button and checkout, all plans, all 26 languages. Checkout is now an automatic PayPal subscription (renews itself each period, cancel anytime in PayPal) with the Nova uid attached; auto-renew note in all 26 languages. Free IPN webhook for fully automatic activation prepared in tools/paypal-ipn-worker.js (not deployed yet; activation stays Ya pague -> Admin until then). Admin/Firebase account unchanged.
 
 New in v1.5.4: iPhone mode, auto-detected in any iOS browser (Safari, Chrome, Firefox, Edge - all WebKit) on iPhone/iPod only; Android, desktop, TV and Steam Deck unchanged. Big touch targets, one-row scrollable header, sticky search, bottom thumb navigation (Home, Categories, Search, Favorites, Retro), safe-area padding and no input zoom. Retro fills the whole screen as a fixed layer (iPhone has no element fullscreen) with oversized EmulatorJS touch controls, no page scroll/pinch while playing and a floating Close button; landscape plays best. Strings in all 26 languages.
 
