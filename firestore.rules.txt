@@ -70,6 +70,8 @@ service cloud.firestore {
               || data.referralCount is number)
         && (!('referralBonusGranted' in data)
               || data.referralBonusGranted is bool)
+        && (!('linuxPinKids' in data)
+              || data.linuxPinKids is bool)
         && (!('devices' in data)
               || (data.devices is list && data.devices.size() <= 10));
     }
@@ -102,7 +104,7 @@ service cloud.firestore {
             && request.resource.data.diff(resource.data)
                  .affectedKeys()
                  .hasOnly(['myList', 'myListSource', 'myListUpdatedAt',
-              'profiles', 'profilesUpdatedAt', 'pinHash', 'devices'])
+              'profiles', 'profilesUpdatedAt', 'pinHash', 'linuxPinKids', 'devices'])
             && validListFields(request.resource.data));
 
       allow delete: if isAdmin();
