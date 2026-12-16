@@ -8,6 +8,8 @@
  *   FIREBASE_SERVICE_ACCOUNT  JSON of a Firebase service account
  *                             for project nova-tv-a7af8
  *   PAYPAL_RECEIVER_EMAIL     colladomarcelo11@gmail.com
+ *   OFF_PASSWORD              Open Food Facts global app account
+ *                             novasaludapp (Nova Salud /off-add)
  *
  * Also POST /push (v1.7.7): admin-only push send, see handlePush.
  *
@@ -21,6 +23,8 @@ export default {
   async fetch(request, env) {
     if (new URL(request.url).pathname === "/push")
       return handlePush(request, env);
+    if (new URL(request.url).pathname === "/off-add")
+      return handleOffAdd(request, env);
     if (new URL(request.url).pathname === "/trial-followup")
       return handleTrialFollowup(request, env);
     if (request.method !== "POST") return new Response("ok");
@@ -441,3 +445,68 @@ async function handleTrialFollowup(request, env) {
   return new Response(JSON.stringify(report), { headers: pushCors() });
 }
 /* ---- end v1.7.8 trial follow-up ---- */
+
+/* Nova Salud: add missing product directly to Open Food Facts.
+ * POST /off-add JSON {code,name,brand,quantity,ingredients,lang,
+ * nutriments:{kcal,fat,sat,carb,sugar,fiber,protein,salt} per 100g}
+ * CORS only for Nova Salud. Password only in env.OFF_PASSWORD. */
+const OFF_ORIGIN = "https://nova-salud-app.web.app";
+function offJson(obj, status, origin) {
+  const h = { "Content-Type": "application/json" };
+  if (origin === OFF_ORIGIN) {
+    h["Access-Control-Allow-Origin"] = OFF_ORIGIN;
+    h["Access-Control-Allow-Methods"] = "POST, OPTIONS";
+    h["Access-Control-Allow-Headers"] = "Content-Type";
+  }
+  return new Response(JSON.stringify(obj), { status: status || 200, headers: h });
+}
+async function handleOffAdd(request, env) {
+  const origin = request.headers.get("Origin") || "";
+  if (request.method === "OPTIONS")
+    return origin === OFF_ORIGIN ? offJson({ ok: true }, 200, origin)
+                                 : offJson({ error: "origin" }, 403, origin);
+  if (request.method !== "POST") return offJson({ error: "method" }, 405, origin);
+  if (origin !== OFF_ORIGIN) return offJson({ error: "origin" }, 403, origin);
+  if (!env.OFF_PASSWORD) return offJson({ error: "not_configured" }, 503, origin);
+  let d;
+  try { d = await request.json(); } catch { return offJson({ error: "json" }, 400, origin); }
+  const code = String(d.code || "").replace(/\D/g, "");
+  const name = String(d.name || "").trim().slice(0, 200);
+  if (!/^\d{8,14}$/.test(code) || !name)
+    return offJson({ error: "code_name_required" }, 400, origin);
+  const n = d.nutriments || {};
+  const num = v => (v == null || v === "" || isNaN(+v) || +v < 0 || +v > 1000) ? null : +v;
+  const form = new URLSearchParams({
+    code, user_id: "novasaludapp", password: env.OFF_PASSWORD,
+    app_name: "NovaSalud", app_version: "1.1",
+    comment: "Added via Nova Salud app",
+    product_name: name,
+  });
+  const brand = String(d.brand || "").trim().slice(0, 100);
+  const qty = String(d.quantity || "").trim().slice(0, 60);
+  const ing = String(d.ingredients || "").trim().slice(0, 2000);
+  if (brand) form.set("add_brands", brand);
+  if (qty) form.set("quantity", qty);
+  if (ing) form.set("ingredients_text", ing);
+  const map = { kcal: "energy-kcal", fat: "fat", sat: "saturated-fat",
+    carb: "carbohydrates", sugar: "sugars", fiber: "fiber",
+    protein: "proteins", salt: "salt" };
+  let anyNut = false;
+  for (const k in map) {
+    const v = num(n[k]);
+    if (v != null) { form.set("nutriment_" + map[k], String(v));
+      form.set("nutriment_" + map[k] + "_unit", k === "kcal" ? "kcal" : "g");
+      anyNut = true; }
+  }
+  if (anyNut) form.set("nutrition_data_per", "100g");
+  const r = await fetch("https://world.openfoodfacts.org/cgi/product_jqm2.pl", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded",
+      "User-Agent": "NovaSalud/1.1 (xatusbetazx17@gmail.com)" },
+    body: form.toString(),
+  });
+  const txt = await r.text();
+  let ok = r.ok;
+  try { const j = JSON.parse(txt); ok = ok && (j.status === 1 || j.status_verbose === "fields saved"); } catch {}
+  return offJson({ ok, code }, ok ? 200 : 502, origin);
+}
