@@ -1,7 +1,7 @@
 // Nova TV Firestore security rules
 // Project: nova-tv-a7af8  (publish in Firebase console > Firestore > Rules)
 //
-// Model: users/{uid} = { email, active, createdAt,
+// Model: users/{uid} = { email, active, createdAt, lang,
 //                        paidUntil, trialEndsAt, pinHash,
 //                        myList, myListSource, myListUpdatedAt,
 //                        profiles, profilesUpdatedAt,
@@ -20,6 +20,9 @@
 //                        category }  (in-app support chat v1.6.5:
 //                        owner reads/writes only own thread as
 //                        from:'user', admin replies as from:'admin')
+//        pushTokens/{uid}/devices/{id} = { token, ua, lang,
+//                        updatedAt }  (FCM web-push tokens v1.7.7,
+//                        owner writes only own, admin reads all)
 //        paymentClaims/{id} = { uid, email, plan, amount, days,
 //                        txnId, status, referredBy, createdAt,
 //                        doneAt }  ("Ya pagué" notices; admin activates)
@@ -79,6 +82,8 @@ service cloud.firestore {
               || data.referralBonusGranted is bool)
         && (!('linuxPinKids' in data)
               || data.linuxPinKids is bool)
+        && (!('lang' in data)
+              || (data.lang is string && data.lang.size() <= 16))
         && (!('devices' in data)
               || (data.devices is list && data.devices.size() <= 10));
     }
@@ -96,7 +101,7 @@ service cloud.firestore {
              ['email', 'active', 'createdAt',
               'myList', 'myListSource', 'myListUpdatedAt',
               'profiles', 'profilesUpdatedAt',
-              'referralCode', 'referredBy'])
+              'referralCode', 'referredBy', 'lang'])
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.createdAt is timestamp
         && (request.resource.data.active == false || isAdmin())
@@ -111,7 +116,7 @@ service cloud.firestore {
             && request.resource.data.diff(resource.data)
                  .affectedKeys()
                  .hasOnly(['myList', 'myListSource', 'myListUpdatedAt',
-              'profiles', 'profilesUpdatedAt', 'pinHash', 'linuxPinKids', 'devices'])
+              'profiles', 'profilesUpdatedAt', 'pinHash', 'linuxPinKids', 'devices', 'lang'])
             && validListFields(request.resource.data));
 
       allow delete: if isAdmin();
@@ -250,6 +255,57 @@ service cloud.firestore {
               && validSupportMessage(request.resource.data, 'user'))
           || (isAdmin()
               && validSupportMessage(request.resource.data, 'admin'));
+        allow update, delete: if isAdmin();
+      }
+    }
+
+
+    // Push notification tokens (v1.7.7). Owner: own devices only.
+    // Admin: read all (worker uses service account and bypasses
+    // rules; admin read is for panel/debugging).
+    match /pushTokens/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow write: if false;
+      match /devices/{deviceId} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create, update: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(
+               ['token', 'ua', 'lang', 'updatedAt'])
+          && request.resource.data.token is string
+          && request.resource.data.token.size() >= 20
+          && request.resource.data.token.size() <= 512
+          && request.resource.data.ua is string
+          && request.resource.data.ua.size() <= 200
+          && request.resource.data.lang is string
+          && request.resource.data.lang.size() <= 16
+          && request.resource.data.updatedAt is number;
+        allow delete: if isOwner(uid) || isAdmin();
+      }
+    }
+
+
+    // Aggregate stats v1.7.72: totals only. Signed-in clients may
+    // increment counters; only admin reads. Marker ids are hashes,
+    // no names/emails stored.
+    match /statsDaily/{date} {
+      allow read: if isAdmin();
+      allow create, update: if signedIn()
+        && request.resource.data.keys().hasOnly(
+             ['opens','uniqueUsers','adTotal','adPremium','adNicol',
+              'adSponsor','updatedAt'])
+        && (!('opens' in request.resource.data) || request.resource.data.opens is number)
+        && (!('uniqueUsers' in request.resource.data) || request.resource.data.uniqueUsers is number)
+        && (!('adTotal' in request.resource.data) || request.resource.data.adTotal is number)
+        && (!('adPremium' in request.resource.data) || request.resource.data.adPremium is number)
+        && (!('adNicol' in request.resource.data) || request.resource.data.adNicol is number)
+        && (!('adSponsor' in request.resource.data) || request.resource.data.adSponsor is number)
+        && (!('updatedAt' in request.resource.data) || request.resource.data.updatedAt is number);
+      allow delete: if isAdmin();
+      match /users/{marker} {
+        allow read: if isAdmin();
+        allow create: if signedIn()
+          && request.resource.data.keys().hasOnly(['ts'])
+          && request.resource.data.ts is number;
         allow update, delete: if isAdmin();
       }
     }

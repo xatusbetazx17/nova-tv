@@ -1,0 +1,42 @@
+# Nova TV - Changelog
+
+Parity rule (Marcelo, Dec 28, 2026): every surface stays on the same app
+version, always. The web/PWA app lives on Firebase Hosting; the Android/Fire
+APK and Linux AppImage are shells (carcasas) that load Nova live, so they run
+the current app version automatically. Downloading a shell is optional. Each
+release updates this changelog, the README current-version line and
+`version.json` (`appVersion`) in the same pass. A new shell release is only
+published when the shell itself changes (`shellVersion`).
+
+## v1.7.82 - Dec 28, 2026
+- Universal TV remote support: Nova detects and adapts to Samsung, Fire TV,
+  LG, Sony, Roku, Android/Google TV, Apple TV, Vizio, Hisense, TCL, Philips,
+  Panasonic, Sharp, Toshiba, Insignia, Element, Westinghouse, JVC, RCA, onn
+  and gamepads. Visible Back/Home on every screen, no dead ends.
+- Only remote compatibility added; no content changed. 26 languages.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.82 live.
+
+## v1.7.78-v1.7.81 - Dec 28, 2026
+- Samsung TV remote fixes: RETURN/EXIT back navigation, home focus freeze,
+  Retro D-pad down into system/BIOS/game controls, full-app remote audit.
+
+## v1.7.77 - Dec 27, 2026
+- NOVAMON 3D Costa fix: colors, visible walking character, mobile HUD.
+
+## v1.7.76 - Dec 27, 2026
+- NOVAMON real playable 3D WebGL world, 2.5D toggle kept.
+
+## v1.7.75 - Dec 27, 2026
+- NOVAMON regions enlarged 64x44, subzones, trainers, chests, daily tasks.
+
+## v1.7.74 - Dec 27, 2026
+- NOVAMON Prisma FX lighting, biome particles, graphics quality setting.
+
+## v1.7.73 - Dec 26, 2026
+- Family modes: Modo Abuela, voice help, Iglesia en casa, reminders,
+  Necesito ayuda, radio, weather, Bible trivia/memory, Salud simple.
+- All modes in 26 languages, nothing removed.
+
+## v1.7.55 - Dec 21, 2026 (current shell)
+- Android/Fire/Linux shell loads Nova live and self-updates; TV black-screen
+  fix. Install once, then automatic app updates.

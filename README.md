@@ -3,17 +3,33 @@
 Free, legal live TV channels, movies and anime in your browser - 26 languages.
 Works on Android, iPhone, Linux, computer and TV. Installable as a PWA - tap "Install app" (also on the login screen) to choose the web app, the Android APK or the Linux AppImage.
 
-Watch: https://xatusbetazx17.github.io/nova-tv/
+**Current app version: v1.7.82** (live on Firebase Hosting; every surface below runs this same version)
 
-📺 Enlace corto para TV: https://is.gd/novatvapp (respaldo: https://is.gd/tvnova)
+Watch: https://nova-tv-a7af8.web.app/
 
-## Downloads (v1.5.5)
+📺 Enlace corto para TV: https://is.gd/novatvapp2
 
-- Android APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.5/Nova-TV-1.5.5.apk
-- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.5.5/Nova-TV-1.5.5-x86_64.AppImage
+## Downloads (shell v1.7.55 - loads the live app, currently v1.7.82)
+
+- Android / Fire TV APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.7.55/Nova-TV-1.7.55.apk
+- Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.7.55/Nova-TV-1.7.55-x86_64.AppImage
+
+The downloads are shells (carcasas): since shell v1.7.55 they load Nova TV live from the web, so an installed APK/AppImage automatically runs the current app version (v1.7.82 today) without reinstalling. Downloading is optional - the web/PWA version is the same app. A new shell download is only needed when the shell itself changes; the app version, this README, `version.json` and the release notes are kept in parity on every release (see CHANGELOG.md).
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
+
+New in v1.7.82: universal TV remote support - Nova detects and adapts to Samsung, Fire TV, LG, Sony, Roku, Android/Google TV, Apple TV, Vizio, Hisense, TCL, Philips, Panasonic, Sharp, Toshiba, Insignia, Element, Westinghouse, JVC, RCA, onn and gamepads, with a visible Back/Home control on every screen so nobody gets trapped, in all 26 languages. Only remote compatibility was added; no content changed. (v1.7.78-v1.7.81 fixed Samsung RETURN/focus/Retro D-pad navigation.)
+
+New in v1.7.77: NOVAMON 3D Costa fix - colors, visible walking character, legible mission HUD on mobile, 26 languages.
+
+New in v1.7.76: NOVAMON real playable 3D WebGL world (third-person, same maps/saves), 2.5D toggle kept, 26 languages.
+
+New in v1.7.75: NOVAMON regions enlarged to 64x44 with subzones, trainers, chests, daily resources/tasks, 26 languages.
+
+New in v1.7.74: NOVAMON Prisma FX cinematic lighting, biome particles, graphics quality setting, 26 languages.
+
+New in v1.7.73: family modes - Modo Abuela (Grandma Mode), voice help, Iglesia en casa (Church at Home), family reminders, Necesito ayuda, radio, weather, Bible trivia/memory, Salud simple - each explaining what it is for, in all 26 languages, nothing removed.
 
 New in v1.5.5: PayPal payments now go to the PayPal Business account colladomarcelo11@gmail.com (God First Deals) everywhere in the app - displayed email, copy button and checkout, all plans, all 26 languages. Checkout is now an automatic PayPal subscription (renews itself each period, cancel anytime in PayPal) with the Nova uid attached; auto-renew note in all 26 languages. Free IPN webhook for fully automatic activation prepared in tools/paypal-ipn-worker.js (not deployed yet; activation stays Ya pague -> Admin until then). Admin/Firebase account unchanged.
 
