@@ -8,6 +8,16 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.83 - Dec 31, 2026
+- Retro touch D-pad fix (iPhone/GBA hackrom freeze): GB/GBA now uses
+  dominant-axis single cardinal direction like real hardware; opposite
+  directions are never sent together (most recently touched wins);
+  whole D-pad surface including center/corners receives touches;
+  global pointerup/pointercancel cleanup plus release-all on blur,
+  visibility hidden and pagehide so no button stays stuck.
+- No buttons (X/Y kept), layout or content removed/changed. 26 languages.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.83 live.
+
 ## v1.7.82 - Dec 28, 2026
 - Universal TV remote support: Nova detects and adapts to Samsung, Fire TV,
   LG, Sony, Roku, Android/Google TV, Apple TV, Vizio, Hisense, TCL, Philips,
