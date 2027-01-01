@@ -8,6 +8,14 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.97 - Dec 31, 2026
+
+- Retro cloud-load loop fix after Marcelo confirmed v1.7.96 loaded the cloud save but kept reloading constantly and would not let him advance. Cause: no one-shot applied mark - repeated EmulatorJS game-start hooks (and duplicate auto-start timers) could schedule auto-load again after a successful apply.
+- Auto-load is now marked attempted/applied per game session + game; after `load_state` rc=1 all retry timers stop, applying state clears, and repeated game-start/auth/list/autosave hooks return without re-applying. Duplicate auto-start no longer resets autosave hash/timing or stacks load timers.
+- Autosave continues normally after the one load; explicit manual load from the save list still works; reopening the game starts a new session and loads the latest save once again.
+- Harness: repeated hooks simulated, exactly one `loadState` application per session, second session loads once more; syntax 0 errors. No saves deleted; in-game SRAM and NOVAMON untouched; 26 languages.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.97 live.
+
 ## v1.7.96 - Dec 31, 2026
 
 - Retro: auto-load now selects the latest valid cloud save for the opened game and applies it direct to the saved point, without title/Continue.
