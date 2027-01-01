@@ -9,6 +9,15 @@ release updates this changelog, the README current-version line and
 published when the shell itself changes (`shellVersion`).
 
 
+## v1.7.113 — Retro kanto-origins-safe preset
+
+- Marcelo approved after local ROM analysis: Kanto Origins is FireRed BPRE v0, 16MiB, FLASH1M/Flash128 with added RTC; Gary freeze is most likely expanded script/timing sensitivity, aggravated by running/turbo/transitions.
+- Exact local-only detection: game code BPRE, header version 0, FLASH1M library, RTC library, exactly 16,777,216 bytes and valid logo/fixed byte. No ROM/BIOS included or uploaded.
+- Forced safe runtime for that fingerprint: mGBA, Flash128/RTC core autodetection (libretro exposes no force option), HLE BIOS, frameskip 0, idle optimization Don't Remove, opposing directions off, turbo/fast-forward/rewind/shader/slow-motion/threads/WebGL2 off, vsync/audio sync on.
+- Classic view, no frame/grading and sprite overlay off during events; manual Enhanced/sprite/pack changes are forced back while this ROM is open, without deleting the stored sprite or any save.
+- Checkpoint protection: forced verified checkpoint rotation before manual/verify/exit/close/hide cloud writes and at most every 60 seconds on interval autosave, preserving distinct snapshots. Diagnostic explicitly shows preset/core/code/version/size/save/RTC/BIOS/timing/view/sprite/checkpoint policy.
+- Novedades/advice in 26 languages; Diagnostic v1.7.113. No saves deleted.
+
 ## v1.7.112 — Retro Enhanced PC controls
 
 - Marcelo Jan 1, 2027: Enhanced was automatic but could not be changed on PC, although iPhone allowed it yesterday.

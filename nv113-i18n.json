@@ -1,0 +1,106 @@
+{
+  "ar": {
+    "news17113": "Retro: preset kanto-origins-safe عند اكتشاف BPRE v0 وFlash1M/RTC و16MiB: mGBA Flash128 وHLE وبدون frameskip/idle/turbo/rewind/shader، Classic وبدون sprite overlay، vsync/audio sync وcheckpoint قبل الحدث. بدون ROM. تشخيص v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: احفظ واصنع checkpoint قبل Gary، امشِ ببطء ولا تركض إلى الحدث."
+  },
+  "da": {
+    "news17113": "Retro: preset kanto-origins-safe ved BPRE v0, Flash1M/RTC og 16MiB: mGBA Flash128/HLE uden frameskip/idle/turbo/rewind/shader, Classic uden sprite-overlay, vsync/audio-sync og checkpoint før event. Ingen ROM. Diagnostik v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: gem og lav checkpoint før Gary, gå langsomt og løb ikke ind i eventet."
+  },
+  "de": {
+    "news17113": "Retro: Preset kanto-origins-safe bei BPRE v0, Flash1M/RTC und 16MiB: mGBA Flash128/HLE ohne Frameskip/Idle/Turbo/Rewind/Shader, Classic ohne Sprite-Overlay, Vsync/Audio-Sync und Checkpoint vor Events. Keine ROM. Diagnose v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: vor Gary speichern und Checkpoint erstellen, langsam gehen und nicht ins Event rennen."
+  },
+  "en": {
+    "news17113": "Retro: kanto-origins-safe preset when BPRE v0, Flash1M/RTC and 16MiB are detected: mGBA Flash128/HLE with no frameskip/idle/turbo/rewind/shader, Classic with sprite overlay off, vsync/audio sync and pre-event checkpoints. No ROM included. Diagnostic v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: save and checkpoint before Gary, walk slowly and do not run into the event."
+  },
+  "es": {
+    "news17113": "Retro: preset kanto-origins-safe al detectar BPRE v0, Flash1M/RTC y 16MiB: mGBA Flash128/HLE sin frameskip/idle/turbo/rewind/shader, Classic con sprite overlay apagado, vsync/audio sync y checkpoint antes del evento. Sin ROM incluida. Diagnóstico v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: guarda y crea checkpoint antes de Gary, camina despacio y no entres corriendo al evento."
+  },
+  "fi": {
+    "news17113": "Retro: kanto-origins-safe-esiasetus, kun BPRE v0, Flash1M/RTC ja 16MiB havaitaan: mGBA Flash128/HLE ilman frameskip/idle/turbo/rewind/shaderia, Classic ilman sprite-peittoa, vsync/audio-sync ja checkpoint ennen tapahtumaa. Ei ROMia. Diagnostiikka v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: tallenna ja tee checkpoint ennen Garyä, kävele hitaasti äläkä juokse tapahtumaan."
+  },
+  "fil": {
+    "news17113": "Retro: preset na kanto-origins-safe kapag natukoy ang BPRE v0, Flash1M/RTC at 16MiB: mGBA Flash128/HLE na walang frameskip/idle/turbo/rewind/shader, Classic na naka-off ang sprite overlay, vsync/audio sync at checkpoint bago ang event. Walang ROM. Diagnostic v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: mag-save at checkpoint bago si Gary, dahan-dahang maglakad at huwag tumakbo papasok sa event."
+  },
+  "fr": {
+    "news17113": "Retro : preset kanto-origins-safe si BPRE v0, Flash1M/RTC et 16MiB sont détectés : mGBA Flash128/HLE sans frameskip/idle/turbo/rewind/shader, Classic sans overlay sprite, vsync/audio sync et checkpoint avant événement. Aucune ROM. Diagnostic v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe : sauvegardez et créez un checkpoint avant Gary, marchez lentement sans courir dans l’événement."
+  },
+  "hi": {
+    "news17113": "Retro: BPRE v0, Flash1M/RTC और 16MiB मिलने पर kanto-origins-safe preset: mGBA Flash128/HLE, frameskip/idle/turbo/rewind/shader बंद, Classic में sprite overlay बंद, vsync/audio sync और event से पहले checkpoint. ROM शामिल नहीं. Diagnostic v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: Gary से पहले save/checkpoint करें, धीरे चलें और event में दौड़कर न जाएँ."
+  },
+  "id": {
+    "news17113": "Retro: preset kanto-origins-safe saat BPRE v0, Flash1M/RTC, dan 16MiB terdeteksi: mGBA Flash128/HLE tanpa frameskip/idle/turbo/rewind/shader, Classic tanpa overlay sprite, vsync/audio sync, dan checkpoint sebelum event. Tanpa ROM. Diagnostik v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: simpan dan buat checkpoint sebelum Gary, berjalan perlahan dan jangan berlari ke event."
+  },
+  "it": {
+    "news17113": "Retro: preset kanto-origins-safe con BPRE v0, Flash1M/RTC e 16MiB: mGBA Flash128/HLE senza frameskip/idle/turbo/rewind/shader, Classic senza overlay sprite, vsync/audio sync e checkpoint prima dell’evento. Nessuna ROM. Diagnostica v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: salva e crea un checkpoint prima di Gary, cammina lentamente senza correre nell’evento."
+  },
+  "ja": {
+    "news17113": "Retro：BPRE v0、Flash1M/RTC、16MiB検出時にkanto-origins-safeプリセット。mGBA Flash128/HLE、frameskip/idle/turbo/rewind/shaderなし、Classicでsprite overlayオフ、vsync/audio sync、イベント前checkpoint。ROMなし。診断 v1.7.113。",
+    "retroKantoSafeAdvice": "Kanto Origins Safe：Garyの前に保存とcheckpointを行い、走らずゆっくりイベントへ歩いてください。"
+  },
+  "ko": {
+    "news17113": "Retro: BPRE v0, Flash1M/RTC, 16MiB 감지 시 kanto-origins-safe 프리셋: mGBA Flash128/HLE, frameskip/idle/turbo/rewind/shader 없음, Classic에서 sprite overlay 끔, vsync/audio sync 및 이벤트 전 checkpoint. ROM 없음. 진단 v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: Gary 전에 저장/checkpoint하고, 이벤트로 뛰지 말고 천천히 걸어가세요."
+  },
+  "nl": {
+    "news17113": "Retro: preset kanto-origins-safe bij BPRE v0, Flash1M/RTC en 16MiB: mGBA Flash128/HLE zonder frameskip/idle/turbo/rewind/shader, Classic zonder sprite-overlay, vsync/audio-sync en checkpoint vóór events. Geen ROM. Diagnose v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: sla op en maak een checkpoint vóór Gary, loop langzaam en ren het event niet in."
+  },
+  "no": {
+    "news17113": "Retro: preset kanto-origins-safe ved BPRE v0, Flash1M/RTC og 16MiB: mGBA Flash128/HLE uten frameskip/idle/turbo/rewind/shader, Classic uten sprite-overlay, vsync/audio-sync og checkpoint før event. Ingen ROM. Diagnostikk v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: lagre og lag checkpoint før Gary, gå sakte og ikke løp inn i eventet."
+  },
+  "pl": {
+    "news17113": "Retro: preset kanto-origins-safe po wykryciu BPRE v0, Flash1M/RTC i 16MiB: mGBA Flash128/HLE bez frameskip/idle/turbo/rewind/shadera, Classic bez nakładki sprite, vsync/audio sync i checkpoint przed wydarzeniem. Bez ROM. Diagnostyka v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: zapisz i utwórz checkpoint przed Garym, idź powoli i nie wbiegaj do wydarzenia."
+  },
+  "pt": {
+    "news17113": "Retro: preset kanto-origins-safe ao detectar BPRE v0, Flash1M/RTC e 16MiB: mGBA Flash128/HLE sem frameskip/idle/turbo/rewind/shader, Classic com overlay de sprite desligado, vsync/audio sync e checkpoint antes do evento. Sem ROM. Diagnóstico v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: salve e crie checkpoint antes de Gary, caminhe devagar e não entre correndo no evento."
+  },
+  "ro": {
+    "news17113": "Retro: preset kanto-origins-safe la detectarea BPRE v0, Flash1M/RTC și 16MiB: mGBA Flash128/HLE fără frameskip/idle/turbo/rewind/shader, Classic fără overlay sprite, vsync/audio sync și checkpoint înainte de eveniment. Fără ROM. Diagnostic v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: salvează și creează checkpoint înainte de Gary, mergi încet și nu alerga în eveniment."
+  },
+  "ru": {
+    "news17113": "Retro: preset kanto-origins-safe при BPRE v0, Flash1M/RTC и 16MiB: mGBA Flash128/HLE без frameskip/idle/turbo/rewind/shader, Classic без sprite overlay, vsync/audio sync и checkpoint перед событием. Без ROM. Диагностика v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: сохранитесь и создайте checkpoint перед Gary, идите медленно и не вбегайте в событие."
+  },
+  "sv": {
+    "news17113": "Retro: preset kanto-origins-safe vid BPRE v0, Flash1M/RTC och 16MiB: mGBA Flash128/HLE utan frameskip/idle/turbo/rewind/shader, Classic utan sprite-overlay, vsync/audio-sync och checkpoint före event. Ingen ROM. Diagnostik v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: spara och skapa checkpoint före Gary, gå långsamt och spring inte in i eventet."
+  },
+  "sw": {
+    "news17113": "Retro: preset kanto-origins-safe BPRE v0, Flash1M/RTC na 16MiB zinapogunduliwa: mGBA Flash128/HLE bila frameskip/idle/turbo/rewind/shader, Classic bila sprite overlay, vsync/audio sync na checkpoint kabla ya tukio. Hakuna ROM. Utambuzi v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: hifadhi na unda checkpoint kabla ya Gary, tembea polepole wala usikimbilie tukio."
+  },
+  "th": {
+    "news17113": "Retro: preset kanto-origins-safe เมื่อพบ BPRE v0, Flash1M/RTC และ 16MiB: mGBA Flash128/HLE ไม่มี frameskip/idle/turbo/rewind/shader, Classic ปิด sprite overlay, vsync/audio sync และ checkpoint ก่อนเหตุการณ์ ไม่มี ROM วินิจฉัย v1.7.113",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: บันทึกและสร้าง checkpoint ก่อน Gary เดินช้า ๆ และอย่าวิ่งเข้าเหตุการณ์"
+  },
+  "tr": {
+    "news17113": "Retro: BPRE v0, Flash1M/RTC ve 16MiB algılanınca kanto-origins-safe preset: mGBA Flash128/HLE, frameskip/idle/turbo/rewind/shader kapalı, Classic ve sprite overlay kapalı, vsync/audio sync ve olay öncesi checkpoint. ROM yok. Tanı v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: Gary öncesi kaydedip checkpoint oluşturun, yavaş yürüyün ve olaya koşarak girmeyin."
+  },
+  "uk": {
+    "news17113": "Retro: preset kanto-origins-safe за BPRE v0, Flash1M/RTC і 16MiB: mGBA Flash128/HLE без frameskip/idle/turbo/rewind/shader, Classic без sprite overlay, vsync/audio sync і checkpoint перед подією. Без ROM. Діагностика v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: збережіться й створіть checkpoint перед Gary, ідіть повільно й не вбігайте в подію."
+  },
+  "vi": {
+    "news17113": "Retro: preset kanto-origins-safe khi phát hiện BPRE v0, Flash1M/RTC và 16MiB: mGBA Flash128/HLE không frameskip/idle/turbo/rewind/shader, Classic tắt sprite overlay, vsync/audio sync và checkpoint trước sự kiện. Không có ROM. Chẩn đoán v1.7.113.",
+    "retroKantoSafeAdvice": "Kanto Origins Safe: lưu và tạo checkpoint trước Gary, đi chậm và đừng chạy vào sự kiện."
+  },
+  "zh-CN": {
+    "news17113": "Retro：检测到 BPRE v0、Flash1M/RTC 和 16MiB 时启用 kanto-origins-safe 预设：mGBA Flash128/HLE，无 frameskip/idle/turbo/rewind/shader，Classic 且关闭 sprite overlay，vsync/audio sync，事件前 checkpoint。无 ROM。诊断 v1.7.113。",
+    "retroKantoSafeAdvice": "Kanto Origins Safe：在 Gary 前保存并创建 checkpoint，慢慢走，不要跑进事件。"
+  }
+}
