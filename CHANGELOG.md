@@ -8,6 +8,12 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.89 - Dec 31, 2026
+- NOVAMON only: house interiors rebuilt as a playable room filling the screen (photo fix from Marcelo's Deck/monitor: no diagonal beams, no giant yellow foreground wall, south wall reduced to a baseboard, side walls step down toward the camera, player/companion/NPCs/furniture on the floor, clear exit).
+- Interact with everything inside: nearest-target A-button prompt with highlight ring for NPCs, bed/table/kitchen/books/plants/profession objects/chest/door; profession activity objects give a small once-per-day reward; existing loot/rest/heal/meal/books/shop/map actions preserved.
+- Unique interiors, AAA layer, unique music, save, 8 regions, Prismadex 80, contained touch/gamepad/keyboard/remote controls and 26 languages intact; nothing removed.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.89 live.
+
 ## v1.7.88 - Dec 31, 2026
 - NOVAMON only AAA layer: living walk/run/idle/talk/attack/hurt/evolution animation enrichment, weather/day-night grade with rain/snow/fog/storm, original WebAudio footsteps by surface, doors, grass/water, menu/confirm, capture, attack, heal, reward, evolution and species cries, plus ambient weather loop.
 - Dialogue scenes with letterbox/camera focus and per-region mercy/bravery choices; cinematic battle impact rings/speed lines/hurt vignette; Prisma base upgrades, 24 collectible shards, daily reward/streak, bond progression, tutorial coach, premium UI and accessibility settings (SFX, shake, flashes, large text, high contrast).
