@@ -8,6 +8,13 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.98 - Dec 31, 2026
+
+- iPhone stale-page fix after Marcelo reported Retro still looped on iPhone after v1.7.97 and asked whether to wait. Live Firebase index/version were verified exactly v1.7.97 with `Cache-Control: no-cache, no-store, must-revalidate` for `/`, `/index.html`, `/version.json` and `/firebase-messaging-sw.js`; the push service worker has no fetch cache. An already-open/suspended iOS Safari/PWA page can still keep running old JS (BFCache/memory), and waiting does not update it.
+- Root update-check defect: baked version was still 1.7.37 and the check read shell `version` (1.7.55) instead of `appVersion`, so it never forced an app refresh. v1.7.98 bakes 1.7.98, checks live `appVersion` on load, `pageshow` BFCache restore and return to foreground (throttled), clears only Cache Storage, updates service workers, and reloads once per new version with `?novaV=`; if a Retro game is running it defers behind an update button instead of interrupting play.
+- No saves/data deleted: localStorage, IndexedDB, in-game SRAM and Firestore cloud saves are untouched. Retro diagnostic now shows v1.7.98. News in 26 languages; NOVAMON untouched.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.98 live.
+
 ## v1.7.97 - Dec 31, 2026
 
 - Retro cloud-load loop fix after Marcelo confirmed v1.7.96 loaded the cloud save but kept reloading constantly and would not let him advance. Cause: no one-shot applied mark - repeated EmulatorJS game-start hooks (and duplicate auto-start timers) could schedule auto-load again after a successful apply.
