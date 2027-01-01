@@ -8,6 +8,12 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.93 - Dec 31, 2026
+- Retro cloud-load deep fix after Marcelo reported no cloud game loaded: Firestore saves were verified present and valid RASTATE states, so loading now uses EmulatorJS load_state return code, retries up to 12s until the core accepts the state, and only reports success when verified (return code or changed running state).
+- Autosave is blocked from overwriting a found cloud save until that save has actually loaded; unique EJS_gameID per core+game separates browser saves/states between games.
+- Safe visible diagnostic in Retro (version, account OK/NO, save count, core/game, auto-load, last result/error code; no UID/email/state shown). No saves deleted; NOVAMON untouched; 26 languages.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.93 live.
+
 ## v1.7.92 - Dec 31, 2026
 - Retro cloud-save fix after Marcelo reported cloud saves not loading: save list now refreshes after login and whenever the Retro panel opens, auto-load defaults on, the same game is recognized despite small file-name changes (legacy exact-name saves still found), choosing a save before opening the game queues it for game start, load retries while the core becomes ready, and failures show a message instead of failing silently.
 - Existing cloud saves are protected: if auto-load is off, autosave will not overwrite the found cloud save; before any replacement the previous state is backed up as an "(anterior)" save when capacity allows. No saves deleted.
