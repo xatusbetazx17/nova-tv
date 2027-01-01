@@ -9,6 +9,15 @@ release updates this changelog, the README current-version line and
 published when the shell itself changes (`shellVersion`).
 
 
+## v1.7.112 — Retro Enhanced PC controls
+
+- Marcelo Jan 1, 2027: Enhanced was automatic but could not be changed on PC, although iPhone allowed it yesterday.
+- Cause/fix: overlay/menu were absolutely positioned inside the current fullscreen/EJS/Deck host and keyboard/gamepad navigation only cycled four action buttons, intercepting arrows before selects/sliders could change. Menu/overlay are now fixed, explicitly pointer/cursor/user-select enabled, inert/aria-hidden cleared, and wheel/touch/mouse events contained without preventing native controls.
+- All Enhanced selects, sliders and buttons are reachable by mouse; Tab/Shift+Tab and Up/Down move focus, Left/Right keep native select/slider adjustment, Enter/Space activate buttons, Escape returns. Gamepad D-pad Up/Down moves through every control, Left/Right adjusts select/slider, A activates/cycles, B returns.
+- Manual view/filter/frame/scale changes mark preset Custom; focused controls are not overwritten by sync; per-game localStorage persistence reports stored state internally. UI/Novedades in 26 languages; Diagnostic v1.7.112. No saves deleted.
+- Own-sprite Enhanced editor/importer in same version: user-local PNG/JPEG/WebP only (SVG rejected), 2 MB file cap, magic-byte and MIME checks, 16–2048 px dimensions, decode + canvas re-encode to PNG max 1024 px stripping metadata/scripts, 1.9 MB stored-data cap, preview/name/dimensions, enable/position/size/opacity/flip/rotate/pixel-smooth editor, pointer-transparent overlay/frame, per-game local persistence and removal.
+- Enhancement pack v3 exports/imports sprite metadata/settings only, never image data, code, URLs, ROM/BIOS or assets; nested metadata validation rejects data/image/model/code fields. Legal note in 26 languages: original/rights-owned images only, Nova includes no Nintendo/SuperDream assets and does not promise identifiable 3D.
+
 ## v1.7.111 — Adaptive Retro Enhanced
 
 - Original web Enhanced layer adapting to detected game/system: Pokémon GBA/GBC and NES/SNES/Sega/N64/PSX/NDS visual presets, per-game persistence, Classic/Enhanced, HD/Vivid/CRT/Smooth/Sharp filters, Prisma/CRT/handheld/arcade frames, fit/pixel-perfect integer/fill scaling, brightness/contrast/saturation/hue/warmth color grading, scanlines and vignette.
