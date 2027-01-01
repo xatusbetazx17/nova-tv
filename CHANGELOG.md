@@ -8,6 +8,17 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.84 - Dec 31, 2026
+- NOVAMON polish from approved visual design: analog touch joystick,
+  gamepad/keyboard/TV-remote movement merged without overwriting each
+  other, running, smooth third-person camera with pitch/zoom, minimap,
+  richer quality-scaled 3D world, unique house exteriors.
+- Unique interiors for every enterable house/building by region,
+  occupant and profession: distinct palette/layout/furniture/activity,
+  clear exit, NPC schedules/missions/save preserved.
+- 8 regions, Prismadex 80, NPCs, vehicles and 26 languages intact.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.84 live.
+
 ## v1.7.83 - Dec 31, 2026
 - Retro touch D-pad fix (iPhone/GBA hackrom freeze): GB/GBA now uses
   dominant-axis single cardinal direction like real hardware; opposite
