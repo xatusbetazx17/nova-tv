@@ -9,6 +9,15 @@ release updates this changelog, the README current-version line and
 published when the shell itself changes (`shellVersion`).
 
 
+## v1.7.107 — Retro Recovery selection + lineage metadata
+
+- Marcelo Jan 1, 2027 1:38 AM: v1.7.106 returned him far back again. Cause: Recovery priority required Recovery.updatedAt > Previous.updatedAt, but Previous rotation date (1:30 AM) was newer than advanced Recovery (1:26 AM), while Previous content was the old Dec 31 9:17 PM point and Actual had been re-saved from it.
+- Removed that timestamp comparison. Recovery now loads first when it is distinct from Actual (sample similarity <0.90), Actual is essentially Previous re-saved (>=0.88), all three share the same lineage, and progress timestamps are within 24 hours of each other. Watchdog rollback remains if Recovery is truly frozen; bounded chain, no loop, no saves deleted.
+- Lineage metadata on new save writes and verified copies: progressAt, writtenAt, lineageId, sourceId, sourceProgressAt, derivedFromId, appVersion. Copies preserve progressAt/lineage and record derivation. Firestore rules updated and published to allow only these optional typed fields.
+- Selector sorts and dates by progressAt (fallback updatedAt), marks the exact auto-load pick with ⭐ Recommended, and keeps the advanced-Recovery warning. News/recommended label in 26 languages; Diagnostic v1.7.107.
+- Harness: Marcelo timestamps/similarities chain Recovery -> Actual -> Previous -> Older PASS; stale >24h and lineage-mismatch cases keep Actual first PASS; inline script syntax 0 errors.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.107 live.
+
 ## v1.7.106 — Retro anti-freeze watchdog + advanced-progress priority
 
 - Marcelo Jan 1, 2027 1:30 AM: v1.7.105 returned him far back. Firestore then: Actual re-saved Jan 1 1:31 AM from old point, Previous rotation Jan 1 1:30 AM (content Dec 31 9:17 PM), Recovery Jan 1 1:26 AM, Older Dec 31 8:51 PM; all valid RASTATE 528,472 bytes. Similarities Actual/Previous ~0.93, Recovery/Actual ~0.775, Recovery/Previous ~0.771: Recovery is the distinct advanced Gary point, Actual/Previous are the old point.

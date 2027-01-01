@@ -8,7 +8,9 @@
 //                        referralCode, referredBy, referralCount,
 //                        referralBonusGranted, devices }
 //        users/{uid}/retroSaves/{id} = { core, game, stateB64, size,
-//                        updatedAt }  (Retro save states, owner-only,
+//                        updatedAt, progressAt?, writtenAt?, lineageId?,
+//                        sourceId?, sourceProgressAt?, derivedFromId?,
+//                        appVersion? }  (Retro save states, owner-only,
 //                        small consoles only, <=700KB state, the app
 //                        caps at 10 saves/account; ROMs never upload)
 //        config/announcement {text,active,updatedAt}, config/affiliates {links,updatedAt}
@@ -127,7 +129,9 @@ service cloud.firestore {
         allow read, delete: if isOwner(uid);
         allow create, update: if isOwner(uid)
           && request.resource.data.keys().hasOnly(
-               ['core', 'game', 'stateB64', 'size', 'updatedAt'])
+               ['core', 'game', 'stateB64', 'size', 'updatedAt',
+                'progressAt', 'writtenAt', 'lineageId', 'sourceId',
+                'sourceProgressAt', 'derivedFromId', 'appVersion'])
           && request.resource.data.core in
                ['nes', 'snes', 'segaMD', 'segaMS', 'segaGG', 'gb', 'gba']
           && request.resource.data.game is string
@@ -136,7 +140,25 @@ service cloud.firestore {
           && request.resource.data.stateB64.size() <= 960000
           && request.resource.data.size is number
           && request.resource.data.size <= 716800
-          && request.resource.data.updatedAt is number;
+          && request.resource.data.updatedAt is number
+          && (!('progressAt' in request.resource.data)
+              || request.resource.data.progressAt is number)
+          && (!('writtenAt' in request.resource.data)
+              || request.resource.data.writtenAt is number)
+          && (!('sourceProgressAt' in request.resource.data)
+              || request.resource.data.sourceProgressAt is number)
+          && (!('lineageId' in request.resource.data)
+              || (request.resource.data.lineageId is string
+                  && request.resource.data.lineageId.size() <= 128))
+          && (!('sourceId' in request.resource.data)
+              || (request.resource.data.sourceId is string
+                  && request.resource.data.sourceId.size() <= 128))
+          && (!('derivedFromId' in request.resource.data)
+              || (request.resource.data.derivedFromId is string
+                  && request.resource.data.derivedFromId.size() <= 128))
+          && (!('appVersion' in request.resource.data)
+              || (request.resource.data.appVersion is string
+                  && request.resource.data.appVersion.size() <= 32));
       }
     }
 
