@@ -9,6 +9,15 @@ release updates this changelog, the README current-version line and
 published when the shell itself changes (`shellVersion`).
 
 
+## v1.7.108 — Retro save protection / distinct checkpoint rescue
+
+- Marcelo Jan 1, 2027 1:45 AM: current point is near the beginning; his real progress was level 17 with Bulbasaur heading to the Pokémon League/Gary. Read-only Firestore inventory (8 docs, 6 Kanto, all RASTATE 528,472 bytes): Actual Jan 1 1:43 AM, Recovery 1:40 AM, Checkpoint 2 1:32 AM, Checkpoint 1/Previous/Older identical Dec 31 8:51 PM. Actual/Recovery/Previous cluster similarity ~0.93-0.94; Checkpoint 2 only ~0.58-0.59 vs them. No cloud copy contains a level-17 party; Checkpoint 2 contains a Gen III flash save (player X, 0:02:25, no party), so it is a distinct early save, not proof of level-17 progress. Advanced Recovery from 1:26 AM was overwritten at 1:40 AM.
+- Candidate selection: if Actual, Recovery and Previous form an early-game cluster and a same-lineage checkpoint within 7 days is very distinct (<0.75), that checkpoint is Recommended and loads first, with watchdog rollback if frozen.
+- Immutable distinct snapshots: checkpoint/previous rotation is skipped when it would overwrite a very distinct snapshot (<0.90 similarity), preserving possible advanced progress.
+- Every listed cloud copy now has a Download .state backup button. News/download label in 26 languages; Diagnostic v1.7.108.
+- Harness with Marcelo's real state bytes: chain Checkpoint 2 -> Recovery -> Actual -> Checkpoint 1 -> Previous -> Older PASS; inline scripts syntax 0 errors.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.108 live.
+
 ## v1.7.107 — Retro Recovery selection + lineage metadata
 
 - Marcelo Jan 1, 2027 1:38 AM: v1.7.106 returned him far back again. Cause: Recovery priority required Recovery.updatedAt > Previous.updatedAt, but Previous rotation date (1:30 AM) was newer than advanced Recovery (1:26 AM), while Previous content was the old Dec 31 9:17 PM point and Actual had been re-saved from it.
