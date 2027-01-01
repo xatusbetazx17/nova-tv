@@ -8,6 +8,13 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.85 - Dec 31, 2026
+- NOVAMON only: real 3D unique house/building interiors with third-person camera, profession/region furniture, NPCs, collisions, clear exit and Auto/Low/Medium/High quality.
+- NOVAMON battle in 3D: biome arena, animated player/rival creatures, Prisma attack effects and cinematic camera; team/Prismadex rotating 3D showcase with stats/evolution detail.
+- NOVAMON GBA-style pad everywhere: joystick/D-pad, A/B/X/Y, L/R, Start/Select for touch, gamepad, keyboard and TV remote; opposite directions cancel and inputs release on blur/hide/pagehide.
+- Save, 8 regions, Prismadex 80, NPCs/schedules, missions, vehicles and 26 languages intact; nothing removed.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.85 live.
+
 ## v1.7.84 - Dec 31, 2026
 - NOVAMON polish from approved visual design: analog touch joystick,
   gamepad/keyboard/TV-remote movement merged without overwriting each

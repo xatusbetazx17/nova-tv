@@ -3,25 +3,27 @@
 Free, legal live TV channels, movies and anime in your browser - 26 languages.
 Works on Android, iPhone, Linux, computer and TV. Installable as a PWA - tap "Install app" (also on the login screen) to choose the web app, the Android APK or the Linux AppImage.
 
-**Current app version: v1.7.84** (live on Firebase Hosting; every surface below runs this same version)
+**Current app version: v1.7.85** (live on Firebase Hosting; every surface below runs this same version)
 
 Watch: https://nova-tv-a7af8.web.app/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp2
 
-## Downloads (shell v1.7.55 - loads the live app, currently v1.7.84)
+## Downloads (shell v1.7.55 - loads the live app, currently v1.7.85)
 
 - Android / Fire TV APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.7.55/Nova-TV-1.7.55.apk
 - Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.7.55/Nova-TV-1.7.55-x86_64.AppImage
 
-The downloads are shells (carcasas): since shell v1.7.55 they load Nova TV live from the web, so an installed APK/AppImage automatically runs the current app version (v1.7.84 today) without reinstalling. Downloading is optional - the web/PWA version is the same app. A new shell download is only needed when the shell itself changes; the app version, this README, `version.json` and the release notes are kept in parity on every release (see CHANGELOG.md).
+The downloads are shells (carcasas): since shell v1.7.55 they load Nova TV live from the web, so an installed APK/AppImage automatically runs the current app version (v1.7.85 today) without reinstalling. Downloading is optional - the web/PWA version is the same app. A new shell download is only needed when the shell itself changes; the app version, this README, `version.json` and the release notes are kept in parity on every release (see CHANGELOG.md).
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
 
-New in v1.7.84: NOVAMON polish - smooth analog movement with touch joystick/gamepad/keyboard/TV remote, running, third-person camera zoom, minimap, richer 3D world, and unique interiors in every house by region/profession. Save, 8 regions, Prismadex 80, NPCs and missions intact; nothing removed, 26 languages. Shell downloads unchanged: shell v1.7.55 loads v1.7.84 live.
+New in v1.7.85: NOVAMON full 3D - unique 3D house interiors, 3D battle arena/creatures, team/Prismadex rotating 3D showcase, and its own GBA-style pad (D-pad, A/B/X/Y, L/R, Start/Select) for touch, gamepad, keyboard and TV remote. Save, 8 regions, Prismadex 80, NPCs and missions intact; nothing removed, 26 languages. Shell downloads unchanged: shell v1.7.55 loads v1.7.85 live.
 
-New in v1.7.83: Retro touch D-pad fix - GB/GBA moves in one cardinal direction like real hardware (no diagonals/opposite directions freezing hackrom characters), the whole D-pad surface receives touches, and no button stays stuck when lifting a finger or switching apps. No buttons/content removed, 26 languages. Shell downloads unchanged: shell v1.7.55 loads v1.7.84 live.
+New in v1.7.84: NOVAMON polish - smooth analog movement with touch joystick/gamepad/keyboard/TV remote, running, third-person camera zoom, minimap, richer 3D world, and unique interiors in every house by region/profession. Save, 8 regions, Prismadex 80, NPCs and missions intact; nothing removed, 26 languages. Shell downloads unchanged: shell v1.7.55 loads v1.7.85 live.
+
+New in v1.7.83: Retro touch D-pad fix - GB/GBA moves in one cardinal direction like real hardware (no diagonals/opposite directions freezing hackrom characters), the whole D-pad surface receives touches, and no button stays stuck when lifting a finger or switching apps. No buttons/content removed, 26 languages. Shell downloads unchanged: shell v1.7.55 loads v1.7.85 live.
 
 New in v1.7.82: universal TV remote support - Nova detects and adapts to Samsung, Fire TV, LG, Sony, Roku, Android/Google TV, Apple TV, Vizio, Hisense, TCL, Philips, Panasonic, Sharp, Toshiba, Insignia, Element, Westinghouse, JVC, RCA, onn and gamepads, with a visible Back/Home control on every screen so nobody gets trapped, in all 26 languages. Only remote compatibility was added; no content changed. (v1.7.78-v1.7.81 fixed Samsung RETURN/focus/Retro D-pad navigation.)
 
