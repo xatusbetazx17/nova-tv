@@ -8,6 +8,13 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.90 - Dec 31, 2026
+- NOVAMON only: fixed players getting stuck inside houses with smaller feet collision, soft small-object collision, clear door corridor/route checks, safe spawn and automatic unstuck guidance to the nearest safe floor/waypoint.
+- Transforming Prisma Artifact: tool and land explorer from the start; Ark for lakes/sea, Prisma Wing plane between regions and Prisma Ship spaceship to the first Luna Prisma route unlock through story/medals/existing vehicles. Existing Prisma vehicles are preserved.
+- Expanded districts in all 8 regions: 12 marked points per region with contracts, resources, puzzles, trainers, secrets, collectibles and Prisma story progress; planet system prepared with Luna Prisma sanctuary/resource/guardian activities for future planets/regions.
+- Save extension preserved through migration; unique interiors/interact-with-everything, AAA layer, unique music, Prismadex 80, NPCs/schedules, contained touch/gamepad/keyboard/remote controls and 26 languages intact; nothing removed.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.90 live.
+
 ## v1.7.89 - Dec 31, 2026
 - NOVAMON only: house interiors rebuilt as a playable room filling the screen (photo fix from Marcelo's Deck/monitor: no diagonal beams, no giant yellow foreground wall, south wall reduced to a baseboard, side walls step down toward the camera, player/companion/NPCs/furniture on the floor, clear exit).
 - Interact with everything inside: nearest-target A-button prompt with highlight ring for NPCs, bed/table/kitchen/books/plants/profession objects/chest/door; profession activity objects give a small once-per-day reward; existing loot/rest/heal/meal/books/shop/map actions preserved.
