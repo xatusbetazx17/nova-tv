@@ -9,6 +9,12 @@ release updates this changelog, the README current-version line and
 published when the shell itself changes (`shellVersion`).
 
 
+## v1.7.111 — Adaptive Retro Enhanced
+
+- Original web Enhanced layer adapting to detected game/system: Pokémon GBA/GBC and NES/SNES/Sega/N64/PSX/NDS visual presets, per-game persistence, Classic/Enhanced, HD/Vivid/CRT/Smooth/Sharp filters, Prisma/CRT/handheld/arcade frames, fit/pixel-perfect integer/fill scaling, brightness/contrast/saturation/hue/warmth color grading, scanlines and vignette.
+- Enhancement packs upgraded to validated JSON v2 (v1 still accepted): enum/range checks, 64 KB cap, rejects code/HTML/URLs/assets/models/ROM/BIOS fields or values. No SuperDream code/assets/models and no Nintendo assets included.
+- Fullscreen ☰ Save menu controls and diagnostic include preset/frame/scale/grade; UI/Novedades in 26 languages; Diagnostic v1.7.111. No saves deleted.
+
 ## v1.7.110 — Retro all-core profiles + Classic/Enhanced
 
 - Marcelo approved hackrom compatibility profiles and SuperDream-like functions for every emulator, with bug fixes and no absolute promises. Inspected https://github.com/achimala/superdream: iOS emulator, Classic vs 3D Enhanced Emerald, graphics/model packs; platform MIT but enhancements/dependencies separate terms. No code, assets, models, ROMs or BIOS copied/included.

@@ -3,18 +3,18 @@
 Free, legal live TV channels, movies and anime in your browser - 26 languages.
 Works on Android, iPhone, Linux, computer and TV. Installable as a PWA - tap "Install app" (also on the login screen) to choose the web app, the Android APK or the Linux AppImage.
 
-**Current app version: v1.7.110** (live on Firebase Hosting; every surface below runs this same version)
+**Current app version: v1.7.111** (live on Firebase Hosting; every surface below runs this same version)
 
 Watch: https://nova-tv-a7af8.web.app/
 
 📺 Enlace corto para TV: https://is.gd/novatvapp2
 
-## Downloads (shell v1.7.55 - loads the live app, currently v1.7.101)
+## Downloads (shell v1.7.55 - loads the live app, currently v1.7.111)
 
 - Android / Fire TV APK: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.7.55/Nova-TV-1.7.55.apk
 - Linux AppImage: https://github.com/xatusbetazx17/nova-tv/releases/download/v1.7.55/Nova-TV-1.7.55-x86_64.AppImage
 
-The downloads are shells (carcasas): since shell v1.7.55 they load Nova TV live from the web, so an installed APK/AppImage automatically runs the current app version (v1.7.101 today) without reinstalling. Downloading is optional - the web/PWA version is the same app. A new shell download is only needed when the shell itself changes; the app version, this README, `version.json` and the release notes are kept in parity on every release (see CHANGELOG.md).
+The downloads are shells (carcasas): since shell v1.7.55 they load Nova TV live from the web, so an installed APK/AppImage automatically runs the current app version (v1.7.111 today) without reinstalling. Downloading is optional - the web/PWA version is the same app. A new shell download is only needed when the shell itself changes; the app version, this README, `version.json` and the release notes are kept in parity on every release (see CHANGELOG.md).
 
 The same account works on web, Android and Linux. New accounts are activated
 by the administrator after registration.
