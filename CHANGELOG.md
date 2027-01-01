@@ -9,6 +9,14 @@ release updates this changelog, the README current-version line and
 published when the shell itself changes (`shellVersion`).
 
 
+## v1.7.110 — Retro all-core profiles + Classic/Enhanced
+
+- Marcelo approved hackrom compatibility profiles and SuperDream-like functions for every emulator, with bug fixes and no absolute promises. Inspected https://github.com/achimala/superdream: iOS emulator, Classic vs 3D Enhanced Emerald, graphics/model packs; platform MIT but enhancements/dependencies separate terms. No code, assets, models, ROMs or BIOS copied/included.
+- Original web equivalent: per-system/per-game Safe/Balanced/Performance profiles persisted locally; local-only detection for GBA, GB/GBC, NES iNES mapper/battery, SNES header/checksum, Sega header/region and generic size/hash; core options for mGBA/Gambatte/Snes9x/FCEUmm/Genesis Plus GX/Mupen64Plus/PCSX-ReARMed/DeSmuME plus safe generic shader/rewind/fast-forward/vsync/thread defaults.
+- Classic/Enhanced touch-menu controls in fullscreen overlay: Vivid/CRT/Smooth/Sharp filters, scanlines, screenshot PNG, copy diagnostic, import/export validated code-free JSON enhancement packs. Honest limit: Enhanced is visual filtering, not SuperDream iOS 3D world/model replacement.
+- Bugs fixed during harness: unquoted N64 option keys with hyphens caused a whole inline-script syntax error; profile only existed for GBA; EJS options were empty for non-GBA; white-screen watchdog only ran for likely GBA hacks; diagnostic titles could contain raw whitespace. Now all cores inspect/profile/watchdog and titles are sanitized.
+- News/UI labels in 26 languages; Diagnostic v1.7.110. No saves deleted. Shell v1.7.55 loads live.
+
 ## v1.7.109 — Retro GBA hackrom safe profile
 
 - Marcelo Jan 1, 2027 2:48 AM: Kanto Origins freezes as soon as he reaches Gary's place; white screen if running. Question: can Nova run hackroms or is something extra needed?
