@@ -8,6 +8,12 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.95 - Dec 31, 2026
+- Retro cloud auto-load root-cause fix after Marcelo confirmed the in-game (SRAM) save remained but the automatic cloud save did not load as before. Firestore records verified present/valid (GBA RASTATE, 528,472 bytes). Two defects: (1) v1.7.94 verification accepted "state hash changed" as success, but the game progressing on its own changes the hash, so a dropped early load was reported loaded and retries stopped, clearing the overwrite guard; (2) the v1.7.92 normalized save ID could shadow the pre-v1.7.92 legacy exact-name save with a newer title/early-game state written by autosave during the broken releases.
+- Loading now waits until the core is running frames, applies via the low-level loader with absolute path and only succeeds on return code 1 (public-API fallback verified by sampled similarity to the target state), retrying up to 15s. Guard stays on after failure so autosave cannot overwrite the unapplied cloud save.
+- Recovery: until this device verified-loads the legacy save once, the legacy exact-name save wins over the normalized doc; "(anterior)" recovery copy is preserved at least one hour instead of churning every autosave. Diagnostic shows source save id, return code, tries and frame. No saves deleted; SRAM untouched; NOVAMON untouched; 26 languages.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.95 live.
+
 ## v1.7.94 - Dec 31, 2026
 - Retro auto-load regression fix after Marcelo reported the automatic save still did not load: v1.7.93 wrote the state to /game.state but called RetroArch with relative "game.state", so the core looked in its own working directory and rejected it. Loading again uses EmulatorJS public gameManager.loadState(bytes), with spaced retries and verification.
 - Restored legacy/default EJS_gameID=1; the unique ID introduced in v1.7.93 separated existing browser SRAM/saves. One-time preference migration enables auto-load if the old opt-in OFF value remained in localStorage; later explicit OFF is respected.
