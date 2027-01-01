@@ -1,7 +1,7 @@
-/* Nova TV push notifications service worker (FCM web push, v1.7.23).
+/* Nova TV push notifications service worker (FCM web push, v1.7.98).
    Must live at the site root: /firebase-messaging-sw.js
    Public Firebase web config only — no secrets here. */
-/* v1.7.23: never let an old cached page stick. This SW only handles
+/* v1.7.98: never let an old cached page stick. This SW only handles
    push (no fetch cache); on update it activates immediately, deletes
    every Cache Storage bucket and claims clients. */
 self.addEventListener("install", function (event) { self.skipWaiting(); });

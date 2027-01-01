@@ -8,6 +8,53 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+
+## v1.7.106 — Retro anti-freeze watchdog + advanced-progress priority
+
+- Marcelo Jan 1, 2027 1:30 AM: v1.7.105 returned him far back. Firestore then: Actual re-saved Jan 1 1:31 AM from old point, Previous rotation Jan 1 1:30 AM (content Dec 31 9:17 PM), Recovery Jan 1 1:26 AM, Older Dec 31 8:51 PM; all valid RASTATE 528,472 bytes. Similarities Actual/Previous ~0.93, Recovery/Actual ~0.775, Recovery/Previous ~0.771: Recovery is the distinct advanced Gary point, Actual/Previous are the old point.
+- Candidate priority: if Recovery is newer than Previous, very different from Actual, and Actual is essentially Previous re-saved, Recovery loads first; otherwise Actual first, then Recovery/checkpoints/Previous/Older. Manual load uses selected copy first with the rest as bounded rollback chain and warns when not loading the recommended newest advanced copy.
+- Anti-freeze watchdog after every verified load: core frame advance, canvas/state signature change, and real input are monitored; Actual overwrite is held until the point proves alive (guard-blocked writes go only to Recovery). If frames advance but 2+ inputs produce no screen change for 7s, or frames stall 8s, inputs are released and Nova rolls back once to the next candidate; no candidate repeats, no loop. Static waiting without input is not declared frozen.
+- Verified rotating checkpoints: before Actual overwrite (throttled/recovered/manual), ckpt1 rotates to ckpt2 and existing Actual to ckpt1 with readback verification and original dates preserved; Previous rotation also preserves real date instead of falsifying rotation time. Selector labels Recovery/Checkpoint with dates and newest-advanced warning. Diagnostic v1.7.106 appends watchdog state/source/date.
+- Honest limit: impossible to guarantee a game script never locks; this is prevention, detection, and automatic recovery to the most recent good checkpoint without deleting saves or returning far back blindly.
+- News 26 languages; shell v1.7.55 loads v1.7.106 live.
+
+## v1.7.105 — Retro running load + verified fallback chain
+
+- Marcelo photo Jan 1, 2027 1:26 AM: Kanto Origins still frozen where Gary should appear/fight; Diagnostic v1.7.104 load-failed api-paused-sim=0.4913 before-sim=0.4913 src recovery, autosave blocked-guard. Sim unchanged proves pause-before-load did not apply; v1.7.103 running public load had reached 0.9930.
+- Firestore Kanto copies all valid RASTATE 528,472 bytes: Recovery Jan 1 1:26 AM, Actual Dec 31 9:17 PM, Previous 9:16 PM, Older 8:51 PM. Recovery vs Actual similarity 0.7711; Actual vs Previous 0.9932. Recovery may itself be frozen scene, so it no longer wins by newest timestamp.
+- Fix: ensure emulator running before load, wait frames, verify similarity; bounded methods public gm.loadState, FS /game.state + functions.loadState, FS game.state + functions.loadState, each once per candidate. Candidate chain Actual -> Previous -> Older -> Recovery last, only on verified failure. No saves deleted, no reload loop, inputs released, Diagnostic v1.7.105, news 26 languages.
+
+## v1.7.104 — Retro correct-progress verified load
+
+- Marcelo photo Jan 1, 2027 1:10 AM: load-failed rc=0 alternate-sim=0.9930 src recovery, autosave blocked-guard; emulator/save loaded but he was stuck again. Objective: correct latest progress, not stuck/older point.
+- Internal functions.loadState("game.state") kept rc=0 even at frame 955; public gm.loadState(bytes) had applied (99.30% similar). 99.8% threshold too strict for a running GBA. Now load while paused, verify similarity to target vs before (>=98.5% or clear move toward target), release all stuck inputs, resume.
+- Newest Actual/recovery wins; verified recovery promoted to Actual, old Actual rotates to Previous; Previous/recovery ID matching fixed; Recovery label; no saves deleted; one load per opening, no loop.
+- News 26 languages; Diagnostic v1.7.104.
+
+## v1.7.103 — Retro fullscreen cloud overlay
+
+- Floating ☰ Save button and paused overlay inside fullscreen (native/Deck/TV/iPhone): Save and verify now + diagnostic visible without closing the game.
+- Back to game resumes and re-enters fullscreen; Exit fullscreen only keeps game/session alive. Touch, remote long-Menu/Play-Pause/Back-long, gamepad Select+Start/Guide, keyboard F1/F9.
+- Autoload/autosave hard guard unchanged; no load loop.
+
+## v1.7.102 - Dec 31, 2026
+- Retro: Marcelo's Deck photo showed cloud load rc=0 at frame 146 and autosave=no-cloud-core after exit. Load now waits for 600 core frames, then one verified alternate method only if rc=0; no reload loop. If load still fails, new progress saves to a separate recovery copy on exit/pause/manual verify without overwriting Actual. Added Save and verify now and a plain multiline diagnostic showing autosave/autoload toggles and latest cloud date. No saves deleted.
+
+## v1.7.101 - Dec 31, 2026
+
+- Retro autosave fix after Marcelo reported 11:13 PM EST: cloud save loads but stays at same point; progress is not autosaved. Root suspects in v1.7.100: every autosave called col.get() downloading ALL retroSaves docs (megabytes of stateB64) before writing - on iPhone that read can hang, retroAutoBusy stays true forever, and no write reaches Firestore (records showed no cloud write after 9:17 PM loop era). Also sampled hash could miss small progress, silent returns hid off/no-state/too-big/no-account, and interval skipped while menuMode.
+- Fix: normal autosave = one blind set + readback verify (updatedAt/size/state length); rotation/recovery reads only candidate docs; brand-new unknown game does one full list read for cap. Full-state FNV hash, baseline hash after verified load + check 25s later, busy 45s timeout/retry, write 30s timeout, pending close/hide bytes written after current write, interval runs while playing even in menu mode, manual "Guardar en mi cuenta" forces same verified path even if autosave toggle off. Overwrite guard before verified load unchanged. Diagnostic v1.7.101 autosave=writing/ok time/unchanged/blocked-guard/off/no-state/no-account/busy/err code.
+- Harness: simulated Firestore autosave wrote once with colGets=0, diag ok time; second unchanged interval did not rewrite (PASS). News 26 languages; no saves deleted; SRAM/NOVAMON untouched.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.101 live.
+
+## v1.7.100 - Dec 31, 2026
+
+- Retro latest-save investigation after Marcelo reported at 11:02 PM EST that the latest cloud save was not loading well. Firestore metadata (no content exposed, nothing deleted/overwritten): Kanto Origins latest normalized save updated 9:17:52 PM EST, Previous 9:16:33 PM, legacy 8:51:40 PM, all valid RASTATE 528,472 bytes; NO cloud write after 9:17 PM, i.e. none after the v1.7.99 loop fix Marcelo confirmed at 9:53 PM. Auto-load therefore still picks the 9:17 PM loop-era state over Previous/legacy.
+- Code gaps found: the overwrite guard was only armed inside auto-load, so closing a game before the game-start hook/autoload resolved (or iOS pagehide) could autosave a title screen over the latest progress; autosave interval was 60s, so short sessions could end before any cloud write; diagnostic did not show which save/date loaded or whether autosave wrote/was blocked.
+- Fix: guard armed at openRetro for cloud cores until no-save or verified load; autosave check every 20s, writes on change (15s minimum gap); Diagnostic v1.7.100 appends src/srcDate/autosave; save list labels as Current the exact copy auto-load will pick; manual recovery from Previous/Older force-rotates the old latest into Previous on the next write so no version is lost.
+- Harness: picker with real timestamps picks the 9:17 PM latest over Previous/legacy (PASS); autosave blocked before load resolves, allowed after verified load (PASS); syntax 140 inline scripts, 0 errors. News in 26 languages; no saves deleted; SRAM/NOVAMON untouched.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.100 live.
+
 ## v1.7.99 - Dec 31, 2026
 
 - Retro hard load guard after Marcelo reported iPhone still looped after v1.7.98 instructions. Non-cache cause found in code: when `load_state` returned rc!=1, v1.7.98 scheduled another real load call every 1s for up to 20s; each call can reset the game to the saved point even on rc!=1, so progress could not advance ("loading constantly"). No Firestore onSnapshot exists for retroSaves; list/auth/autosave hooks only refresh the list, but session-key guards alone did not stop the in-apply retry loop.
