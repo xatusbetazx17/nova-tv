@@ -8,6 +8,12 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.88 - Dec 31, 2026
+- NOVAMON only AAA layer: living walk/run/idle/talk/attack/hurt/evolution animation enrichment, weather/day-night grade with rain/snow/fog/storm, original WebAudio footsteps by surface, doors, grass/water, menu/confirm, capture, attack, heal, reward, evolution and species cries, plus ambient weather loop.
+- Dialogue scenes with letterbox/camera focus and per-region mercy/bravery choices; cinematic battle impact rings/speed lines/hurt vignette; Prisma base upgrades, 24 collectible shards, daily reward/streak, bond progression, tutorial coach, premium UI and accessibility settings (SFX, shake, flashes, large text, high contrast).
+- Save extension preserved through migration; 8 regions, Prismadex 80, NPCs/schedules, missions, vehicles, interiors/battle/team 3D, unique music, contained touch/gamepad/keyboard/remote controls and 26 languages intact; nothing removed.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.88 live.
+
 ## v1.7.87 - Dec 31, 2026
 - NOVAMON only: fixed 3D house interiors feeling like walking on the roof. Cause: interior camera used non-inverted grid Z at y=7.4 above ceiling beams. Now floor/camera share grid X/Z, south wall is a low dollhouse cutaway, no beams cross the view, wall lamps sit on the north wall, and player/companion/NPCs/furniture stand on the floor with contact shadows; exit gap/mat/arrow clear at floor level.
 - Unique interiors, contained controls, unique music, save, 8 regions, Prismadex 80, NPCs/schedules, missions, vehicles and 26 languages intact; nothing removed.
