@@ -8,6 +8,11 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.87 - Dec 31, 2026
+- NOVAMON only: fixed 3D house interiors feeling like walking on the roof. Cause: interior camera used non-inverted grid Z at y=7.4 above ceiling beams. Now floor/camera share grid X/Z, south wall is a low dollhouse cutaway, no beams cross the view, wall lamps sit on the north wall, and player/companion/NPCs/furniture stand on the floor with contact shadows; exit gap/mat/arrow clear at floor level.
+- Unique interiors, contained controls, unique music, save, 8 regions, Prismadex 80, NPCs/schedules, missions, vehicles and 26 languages intact; nothing removed.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.87 live.
+
 ## v1.7.86 - Dec 31, 2026
 - NOVAMON only: contained controls like Retro. Touch/joystick/D-pad/A/B/X/Y/L/R/Start/Select, keyboard, gamepad and TV remote stay inside NOVAMON; background is inert, focus is trapped, outside gamepad polling sees no pad, and Home/volume/channel/media keys cannot activate Nova options. Exit remains B/Volver by context; normal Nova controls restore on close.
 - NOVAMON battles even more 3D: richer biome arena/runes/backdrop/light pillars, more detailed animated creatures, cinematic attack camera, Prisma beams, impact shockwave/burst and quality scaling.
