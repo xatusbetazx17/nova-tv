@@ -8,6 +8,14 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.96 - Dec 31, 2026
+
+- Retro: auto-load now selects the latest valid cloud save for the opened game and applies it direct to the saved point, without title/Continue.
+- Load uses the exact EmulatorJS `/game.state` + `load_state("game.state")` path and only succeeds on return code 1; removed similarity/hash false success.
+- If the latest save cannot be applied, auto/manual cloud saving stays blocked to protect good progress; cloud versions are listed as Latest/Previous/Older with date and size for manual recovery.
+- No saves deleted or overwritten during recovery; in-game SRAM and NOVAMON untouched; 26 languages.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.96 live.
+
 ## v1.7.95 - Dec 31, 2026
 - Retro cloud auto-load root-cause fix after Marcelo confirmed the in-game (SRAM) save remained but the automatic cloud save did not load as before. Firestore records verified present/valid (GBA RASTATE, 528,472 bytes). Two defects: (1) v1.7.94 verification accepted "state hash changed" as success, but the game progressing on its own changes the hash, so a dropped early load was reported loaded and retries stopped, clearing the overwrite guard; (2) the v1.7.92 normalized save ID could shadow the pre-v1.7.92 legacy exact-name save with a newer title/early-game state written by autosave during the broken releases.
 - Loading now waits until the core is running frames, applies via the low-level loader with absolute path and only succeeds on return code 1 (public-API fallback verified by sampled similarity to the target state), retrying up to 15s. Guard stays on after failure so autosave cannot overwrite the unapplied cloud save.
