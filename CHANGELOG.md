@@ -8,6 +8,14 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.86 - Dec 31, 2026
+- NOVAMON only: contained controls like Retro. Touch/joystick/D-pad/A/B/X/Y/L/R/Start/Select, keyboard, gamepad and TV remote stay inside NOVAMON; background is inert, focus is trapped, outside gamepad polling sees no pad, and Home/volume/channel/media keys cannot activate Nova options. Exit remains B/Volver by context; normal Nova controls restore on close.
+- NOVAMON battles even more 3D: richer biome arena/runes/backdrop/light pillars, more detailed animated creatures, cinematic attack camera, Prisma beams, impact shockwave/burst and quality scaling.
+- All 8 NOVAMON maps/regions and subzones get premium 3D dressing: biome props, backdrop landmarks, animated Prisma motes; interiors/team/Prismadex 3D kept.
+- Unique original WebAudio music per region/map, interior, wild/trainer/boss/guardian/exam/legendary/tournament/corrupt battle, with smooth transitions and in-game volume +/-; mute setting respected.
+- Save, Prismadex 80, NPCs/schedules, missions, vehicles and 26 languages intact; nothing removed.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.86 live.
+
 ## v1.7.85 - Dec 31, 2026
 - NOVAMON only: real 3D unique house/building interiors with third-person camera, profession/region furniture, NPCs, collisions, clear exit and Auto/Low/Medium/High quality.
 - NOVAMON battle in 3D: biome arena, animated player/rival creatures, Prisma attack effects and cinematic camera; team/Prismadex rotating 3D showcase with stats/evolution detail.
