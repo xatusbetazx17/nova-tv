@@ -8,6 +8,12 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.92 - Dec 31, 2026
+- Retro cloud-save fix after Marcelo reported cloud saves not loading: save list now refreshes after login and whenever the Retro panel opens, auto-load defaults on, the same game is recognized despite small file-name changes (legacy exact-name saves still found), choosing a save before opening the game queues it for game start, load retries while the core becomes ready, and failures show a message instead of failing silently.
+- Existing cloud saves are protected: if auto-load is off, autosave will not overwrite the found cloud save; before any replacement the previous state is backed up as an "(anterior)" save when capacity allows. No saves deleted.
+- Cloud systems remain NES, SNES, Genesis/Mega Drive, Master System, Game Gear, Game Boy/Color and GBA; other systems remain local/manual .state. NOVAMON untouched; nothing removed. 26 languages for new texts.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.92 live.
+
 ## v1.7.91 - Dec 31, 2026
 - NOVAMON only: real functional businesses in all 8 regions - lab/observatory, Novamon shop, healing center, Prisma Guard HQ (bank + contracts), market, bakery, library/school, Prisma workshop/smith, inn, herb clinic, and port/airport/station by biome. Unique exterior sign boards, glowing icons, striped awnings, door props, regional architecture/materials (valley/coast/desert/snow/jungle/islands/under/origin all differ outside and inside), unique 3D interiors, staff NPCs by job, business hours, counter/services panel: buy/sell prisms, potions, herbs and materials, free healing, meals, rest, study, repair/recharge, bank deposit/withdraw/interest, contracts, travel/artifact/codex links, daily market deal. Sell prices below buy prices and daily limits prevent farming loops.
 - Interior walking rebuilt after Marcelo's report: furniture hugs the walls with a clear center and door corridor, circle-vs-box collision with substeps and axis sliding, calmer interior speed, NPC spots never overlap furniture, gentle NPC push-out, companion follows only on free floor, clear spawn/exit, rescue only as last resort. Harness route test passed all 88 region/building combinations (spawn, door, furniture, NPC, simulated walking).
