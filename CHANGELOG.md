@@ -8,6 +8,14 @@ release updates this changelog, the README current-version line and
 `version.json` (`appVersion`) in the same pass. A new shell release is only
 published when the shell itself changes (`shellVersion`).
 
+## v1.7.99 - Dec 31, 2026
+
+- Retro hard load guard after Marcelo reported iPhone still looped after v1.7.98 instructions. Non-cache cause found in code: when `load_state` returned rc!=1, v1.7.98 scheduled another real load call every 1s for up to 20s; each call can reset the game to the saved point even on rc!=1, so progress could not advance ("loading constantly"). No Firestore onSnapshot exists for retroSaves; list/auth/autosave hooks only refresh the list, but session-key guards alone did not stop the in-apply retry loop.
+- Fix: window-level hard guard armed only by explicit openRetro() and disarmed only by explicit closeRetro(); one automatic cloud load per game opening, marked done synchronously before async Firestore reads. Autosave, save-list refresh, auth, pageshow/focus update checks, autoload toggle and repeated EJS_onGameStart hooks never re-arm or reload; they increment a blocked counter. Only ONE real load_state call per apply (waiting for core frames before the call remains); on rc!=1 it stops immediately, keeps the overwrite guard, and manual listed-version load remains an explicit user action.
+- Diagnostic v1.7.99 appends applies/blocked/trigger/guard counters. Expected: applies=1, blocked>=0, guard=done; repeated hooks show blocked-reload with trigger name instead of reloading.
+- Harness: syntax 139 inline scripts 0 errors; simulated game-start/auth/list/autosave/toggle/pageshow/focus hooks = exactly 1 load call, 8 blocked; explicit exit+reopen loads once more. No saves deleted; SRAM and NOVAMON untouched; news in 26 languages.
+- Shell downloads unchanged: shell v1.7.55 loads v1.7.99 live.
+
 ## v1.7.98 - Dec 31, 2026
 
 - iPhone stale-page fix after Marcelo reported Retro still looped on iPhone after v1.7.97 and asked whether to wait. Live Firebase index/version were verified exactly v1.7.97 with `Cache-Control: no-cache, no-store, must-revalidate` for `/`, `/index.html`, `/version.json` and `/firebase-messaging-sw.js`; the push service worker has no fetch cache. An already-open/suspended iOS Safari/PWA page can still keep running old JS (BFCache/memory), and waiting does not update it.
